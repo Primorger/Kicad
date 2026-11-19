@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "castellated_pad") (type "KiCad") (uri "${KIPRJMOD}/castellated_pad.pretty") (options "") (descr ""))
+	(lib (name "Library") (type "KiCad") (uri "${KIPRJMOD}/Library.pretty") (options "") (descr ""))
+)
