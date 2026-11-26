@@ -145,187 +145,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Conn_01x02_Pin"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x02_Pin"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x02, script generated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x02_Pin_1_1"
-				(rectangle
-					(start 0.8636 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0.8636 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 0.8636 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -1356,1016 +1175,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MyParts:ESP32-S3-WROOM-1-N16R2"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -10.16 34.1122 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "ESP32-S3-WROOM-1-N16R2"
-				(at -10.16 -35.56 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "XCVR_ESP32-S3-WROOM-1-N16R2"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "PARTREV" "v1.0"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MANUFACTURER" "Espressif"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MAXIMUM_PACKAGE_HEIGHT" "3.25mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "STANDARD" "Manufacturer Recommendations"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "ESP32-S3-WROOM-1-N16R2_0_0"
-				(rectangle
-					(start -10.16 -33.02)
-					(end 10.16 33.02)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin power_in line
-					(at 15.24 -30.48 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 15.24 30.48 180)
-					(length 5.08)
-					(name "3V3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -15.24 27.94 0)
-					(length 5.08)
-					(name "EN"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 5.08 0)
-					(length 5.08)
-					(name "IO4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 2.54 0)
-					(length 5.08)
-					(name "IO5"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 0 0)
-					(length 5.08)
-					(name "IO6"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -2.54 0)
-					(length 5.08)
-					(name "IO7"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -22.86 0)
-					(length 5.08)
-					(name "IO15"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -25.4 0)
-					(length 5.08)
-					(name "IO16"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 15.24 180)
-					(length 5.08)
-					(name "IO17"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 12.7 180)
-					(length 5.08)
-					(name "IO18"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -5.08 0)
-					(length 5.08)
-					(name "IO8"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 10.16 180)
-					(length 5.08)
-					(name "IO19"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 7.62 180)
-					(length 5.08)
-					(name "IO20"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 7.62 0)
-					(length 5.08)
-					(name "IO3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -20.32 180)
-					(length 5.08)
-					(name "IO46"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -7.62 0)
-					(length 5.08)
-					(name "IO9"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -10.16 0)
-					(length 5.08)
-					(name "IO10"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -12.7 0)
-					(length 5.08)
-					(name "IO11"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -15.24 0)
-					(length 5.08)
-					(name "IO12"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "20"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -17.78 0)
-					(length 5.08)
-					(name "IO13"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "21"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -20.32 0)
-					(length 5.08)
-					(name "IO14"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "22"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 5.08 180)
-					(length 5.08)
-					(name "IO21"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "23"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -22.86 180)
-					(length 5.08)
-					(name "IO47"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "24"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -25.4 180)
-					(length 5.08)
-					(name "IO48"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "25"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -17.78 180)
-					(length 5.08)
-					(name "IO45"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "26"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 15.24 0)
-					(length 5.08)
-					(name "IO0"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "27"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 2.54 180)
-					(length 5.08)
-					(name "IO35"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "28"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 0 180)
-					(length 5.08)
-					(name "IO36"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "29"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -2.54 180)
-					(length 5.08)
-					(name "IO37"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "30"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -5.08 180)
-					(length 5.08)
-					(name "IO38"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "31"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -7.62 180)
-					(length 5.08)
-					(name "IO39"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "32"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -10.16 180)
-					(length 5.08)
-					(name "IO40"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "33"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -12.7 180)
-					(length 5.08)
-					(name "IO41"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "34"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -15.24 180)
-					(length 5.08)
-					(name "IO42"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "35"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 22.86 0)
-					(length 5.08)
-					(name "RXD0"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "36"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 20.32 0)
-					(length 5.08)
-					(name "TXD0"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "37"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 10.16 0)
-					(length 5.08)
-					(name "IO2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "38"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 12.7 0)
-					(length 5.08)
-					(name "IO1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "39"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 15.24 -30.48 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "40"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 15.24 -30.48 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "41_1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 15.24 -30.48 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "41_2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 15.24 -30.48 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "41_3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 15.24 -30.48 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "41_4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 15.24 -30.48 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "41_5"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 15.24 -30.48 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "41_6"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 15.24 -30.48 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "41_7"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 15.24 -30.48 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "41_8"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 15.24 -30.48 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "41_9"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "MyParts:LESD5D5.0CT1G"
 			(pin_names
 				(offset 1.016)
@@ -2900,622 +1709,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "MyParts:TPS79533DCQR"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -12.7 11.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "TPS79533DCQR"
-				(at -12.7 -14.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "SOT127P706X180-6N"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TPS79533DCQR_0_0"
-				(rectangle
-					(start -12.7 -10.16)
-					(end 12.7 10.16)
-					(stroke
-						(width 0.41)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin input line
-					(at -17.78 7.62 0)
-					(length 5.08)
-					(name "EN"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -17.78 5.08 0)
-					(length 5.08)
-					(name "IN"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 17.78 -5.08 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 17.78 7.62 180)
-					(length 5.08)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -17.78 2.54 0)
-					(length 5.08)
-					(name "NR/FB"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 17.78 -5.08 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "MyParts:TYPE-C-31-M-12"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at -12.7 13.462 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "TYPE-C-31-M-12"
-				(at -12.7 -13.462 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "HRO_TYPE-C-31-M-12"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "PARTREV" "2020.12.08"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MANUFACTURER" "HRO Electronics Co., Ltd."
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "SNAPEDA_PN" "TYPE-C-31-M-12"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MAXIMUM_PACKAGE_HEIGHT" "3.26 mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "STANDARD" "Manufacturer Recommendations"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "TYPE-C-31-M-12_0_0"
-				(rectangle
-					(start -12.7 -12.7)
-					(end 12.7 12.7)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin power_in line
-					(at 17.78 -10.16 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "A1_B12"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 17.78 10.16 180)
-					(length 5.08)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "A4_B9"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -17.78 5.08 0)
-					(length 5.08)
-					(name "CC1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "A5"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -17.78 2.54 0)
-					(length 5.08)
-					(name "DP1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "A6"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -17.78 0 0)
-					(length 5.08)
-					(name "DN1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "A7"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -17.78 -2.54 0)
-					(length 5.08)
-					(name "SBU1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "A8"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 17.78 -10.16 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "B1_A12"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 17.78 10.16 180)
-					(length 5.08)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "B4_A9"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 17.78 -2.54 180)
-					(length 5.08)
-					(name "CC2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "B5"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 17.78 0 180)
-					(length 5.08)
-					(name "DP2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "B6"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 17.78 2.54 180)
-					(length 5.08)
-					(name "DN2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "B7"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 17.78 5.08 180)
-					(length 5.08)
-					(name "SBU2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "B8"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 17.78 -7.62 180)
-					(length 5.08)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "S1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 17.78 -7.62 180)
-					(length 5.08)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "S2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 17.78 -7.62 180)
-					(length 5.08)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "S3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 17.78 -7.62 180)
-					(length 5.08)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "S4"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -4388,6 +2581,987 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_Wuerth_450301014042"
+			(pin_names
+				(offset 1)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_Wuerth_450301014042"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Button_Switch_THT:SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/450301014042.pdf"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Switch slide, single pole double throw"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "changeover single-pole opposite-side-connection double-throw spdt ON-ON"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SW*Wuerth*WS*SLTV*10x2.5x6.4*P2.54mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Wuerth_450301014042_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254) (xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_Wuerth_450301014042_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TPS79533DCQR:TPS79533DCQR"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -12.7 11.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "TPS79533DCQR"
+				(at -12.7 -14.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "TPS79533DCQR:SOT127P706X180-6N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "500-mA, low-dropout voltage regulator with enable"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DigiKey_Part_Number" "296-13810-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SnapEDA_Link" "https://www.snapeda.com/parts/TPS79533DCQR/Texas+Instruments/view-part/?ref=snap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MF" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "SOT-223-6 Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Check_prices" "https://www.snapeda.com/parts/TPS79533DCQR/Texas+Instruments/view-part/?ref=eda"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MP" "TPS79533DCQR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "TPS79533DCQR_0_0"
+				(rectangle
+					(start -12.7 -10.16)
+					(end 12.7 10.16)
+					(stroke
+						(width 0.41)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -17.78 7.62 0)
+					(length 5.08)
+					(name "EN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 5.08 0)
+					(length 5.08)
+					(name "IN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -5.08 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 7.62 180)
+					(length 5.08)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 2.54 0)
+					(length 5.08)
+					(name "NR/FB"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -5.08 180)
+					(length 5.08)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TYPE-C-31-M-12:TYPE-C-31-M-12"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -12.7 13.462 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "TYPE-C-31-M-12"
+				(at -12.7 -13.462 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "TYPE-C-31-M-12:HRO_TYPE-C-31-M-12"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "USB Connectors 24 Receptacle 1 8.94*7.3mm RoHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MF" "HRO Electronics Co., Ltd."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "3.26 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "Package"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Price" "None"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Check_prices" "https://www.snapeda.com/parts/TYPE-C-31-M-12/HRO+Electronics+Co.%252C+Ltd./view-part/?ref=eda"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "2020.12.08"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SnapEDA_Link" "https://www.snapeda.com/parts/TYPE-C-31-M-12/HRO+Electronics+Co.%252C+Ltd./view-part/?ref=snap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MP" "TYPE-C-31-M-12"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SNAPEDA_PN" "TYPE-C-31-M-12"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Availability" "In Stock"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "HRO Electronics Co., Ltd."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "TYPE-C-31-M-12_0_0"
+				(rectangle
+					(start -12.7 -12.7)
+					(end 12.7 12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -10.16 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A1_B12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 10.16 180)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A4_B9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 5.08 0)
+					(length 5.08)
+					(name "CC1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 2.54 0)
+					(length 5.08)
+					(name "DP1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 0 0)
+					(length 5.08)
+					(name "DN1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 -2.54 0)
+					(length 5.08)
+					(name "SBU1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -10.16 180)
+					(length 5.08)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B1_A12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 10.16 180)
+					(length 5.08)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B4_A9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -2.54 180)
+					(length 5.08)
+					(name "CC2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "DP2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 2.54 180)
+					(length 5.08)
+					(name "DN2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 5.08 180)
+					(length 5.08)
+					(name "SBU2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -7.62 180)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "S1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -7.62 180)
+					(length 5.08)
+					(hide yes)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "S2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -7.62 180)
+					(length 5.08)
+					(hide yes)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "S3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -7.62 180)
+					(length 5.08)
+					(hide yes)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "S4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_names
@@ -4502,8 +3676,8 @@
 		)
 	)
 	(rectangle
-		(start 3.81 21.59)
-		(end 97.79 67.31)
+		(start 17.78 17.78)
+		(end 111.76 63.5)
 		(stroke
 			(width 0)
 			(type default)
@@ -4514,8 +3688,8 @@
 		(uuid "0050da89-76e0-494f-bd3d-1bab23fcf60f")
 	)
 	(rectangle
-		(start 100.33 21.59)
-		(end 182.88 102.87)
+		(start 114.3 17.78)
+		(end 196.85 99.06)
 		(stroke
 			(width 0)
 			(type default)
@@ -4526,8 +3700,8 @@
 		(uuid "37be8e01-64a4-4cfd-8c33-62ab22f737e3")
 	)
 	(rectangle
-		(start 2.54 73.66)
-		(end 97.79 110.49)
+		(start 16.51 69.85)
+		(end 111.76 106.68)
 		(stroke
 			(width 0)
 			(type default)
@@ -4538,8 +3712,8 @@
 		(uuid "5c39527c-1dea-4fa7-b519-248052fe5ee8")
 	)
 	(rectangle
-		(start 267.97 36.83)
-		(end 289.56 52.07)
+		(start 198.755 55.88)
+		(end 231.14 71.12)
 		(stroke
 			(width 0)
 			(type default)
@@ -4550,8 +3724,8 @@
 		(uuid "5f9633e1-e27b-460c-97ed-749503890b21")
 	)
 	(rectangle
-		(start 185.42 21.59)
-		(end 265.43 52.07)
+		(start 199.39 17.78)
+		(end 279.4 48.26)
 		(stroke
 			(width 0)
 			(type default)
@@ -4562,8 +3736,8 @@
 		(uuid "80285c46-9ee4-4301-9913-3f480bbe91e6")
 	)
 	(rectangle
-		(start 185.42 57.15)
-		(end 292.1 102.87)
+		(start 114.3 104.14)
+		(end 220.98 149.86)
 		(stroke
 			(width 0)
 			(type default)
@@ -4575,7 +3749,7 @@
 	)
 	(text "USB-C"
 		(exclude_from_sim no)
-		(at 43.18 21.59 0)
+		(at 57.15 17.78 0)
 		(effects
 			(font
 				(size 3 3)
@@ -4586,9 +3760,9 @@
 		)
 		(uuid "12f9fa51-f229-44c9-8523-c932d4f645d1")
 	)
-	(text "ESP32-S3-WROOM"
+	(text "ESP32-S3-WROOM-1"
 		(exclude_from_sim no)
-		(at 120.65 21.59 0)
+		(at 130.048 17.78 0)
 		(effects
 			(font
 				(size 3 3)
@@ -4599,9 +3773,9 @@
 		)
 		(uuid "4f876e58-caf1-451a-b08b-c3e31a382c24")
 	)
-	(text "BOOT & RST"
+	(text "BOOT / RST"
 		(exclude_from_sim no)
-		(at 209.55 21.59 0)
+		(at 223.52 17.78 0)
 		(effects
 			(font
 				(size 3 3)
@@ -4614,7 +3788,7 @@
 	)
 	(text "PWR Switch"
 		(exclude_from_sim no)
-		(at 267.97 35.56 0)
+		(at 203.2 54.61 0)
 		(effects
 			(font
 				(size 3 3)
@@ -4625,9 +3799,9 @@
 		)
 		(uuid "6d45587e-dcc9-4ea2-a712-8ffce014ede8")
 	)
-	(text "LiPo Charger"
+	(text "Lipo Charger"
 		(exclude_from_sim no)
-		(at 33.02 72.39 0)
+		(at 46.99 68.58 0)
 		(effects
 			(font
 				(size 3 3)
@@ -4640,7 +3814,7 @@
 	)
 	(text "Voltage Regulator\n"
 		(exclude_from_sim no)
-		(at 215.9 57.15 0)
+		(at 144.78 104.14 0)
 		(effects
 			(font
 				(size 3 3)
@@ -4651,9 +3825,9 @@
 		)
 		(uuid "d45c5d86-eae6-42b1-b2b8-bb9ab66c85ef")
 	)
-	(text "VOLTAGE \nDIVIDER\n(3V@4V2 LiPo)"
+	(text "VOLTAGE \nDIVIDER"
 		(exclude_from_sim no)
-		(at 102.87 74.93 0)
+		(at 116.84 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4663,270 +3837,270 @@
 		(uuid "ebf6b8ec-b796-4fe1-99f3-fa1269629282")
 	)
 	(junction
-		(at 19.05 90.17)
+		(at 33.02 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "033293db-6668-40b0-ab85-22ae07d70367")
 	)
 	(junction
-		(at 114.3 36.83)
+		(at 128.27 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0528ce39-c01c-4f77-8e10-02e91dfa35fa")
 	)
 	(junction
-		(at 248.92 45.72)
+		(at 262.89 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "078c98ad-73fc-4650-bca6-fc139685639e")
 	)
 	(junction
-		(at 114.3 39.37)
+		(at 128.27 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "08c50f86-d5a0-4fb5-98ae-41177df790a4")
 	)
 	(junction
-		(at 186.69 35.56)
+		(at 200.66 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "095bc881-d0cc-4874-81dc-cbff85fdb16c")
 	)
 	(junction
-		(at 212.09 73.66)
+		(at 140.97 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0d0a0c2f-a434-4d9c-a31e-a753067f3dc7")
 	)
 	(junction
-		(at 273.05 71.12)
+		(at 201.93 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0f21e872-9060-4226-9455-b63ce3b04937")
 	)
 	(junction
-		(at 73.66 60.96)
+		(at 87.63 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1ef22f2c-313f-438c-a1b2-3bc94a9e2351")
 	)
 	(junction
-		(at 198.12 73.66)
+		(at 127 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "282df589-f6de-48ff-995c-e337a55eeae3")
 	)
 	(junction
-		(at 207.01 45.72)
+		(at 220.98 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2d190b83-8e32-4bd6-a08b-3df3576e7cb0")
 	)
 	(junction
-		(at 161.29 34.29)
+		(at 175.26 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "318109d2-ddc2-453f-a820-ccd6186a7c53")
 	)
 	(junction
-		(at 158.75 34.29)
+		(at 172.72 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "35ea65a8-4f44-44c6-932e-b44cdde30696")
 	)
 	(junction
-		(at 170.18 34.29)
+		(at 184.15 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3a942626-b28b-429b-9261-ed58997537ec")
 	)
 	(junction
-		(at 77.47 87.63)
+		(at 91.44 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3fe1d376-2511-4910-b825-833a6f5962f8")
 	)
 	(junction
-		(at 15.24 92.71)
+		(at 29.21 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "42c68a04-a7c5-42de-8e9b-64a352ca63c3")
 	)
 	(junction
-		(at 270.51 71.12)
+		(at 199.39 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5b408682-9a4d-4a7e-b223-20a4277e389d")
 	)
 	(junction
-		(at 78.74 87.63)
+		(at 92.71 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5b8e2a0b-d566-4cd4-a3be-3c532cc2fd12")
 	)
 	(junction
-		(at 204.47 73.66)
+		(at 133.35 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "615408da-fb07-4a7e-95c0-24372e96d26a")
 	)
 	(junction
-		(at 248.92 35.56)
+		(at 262.89 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "622d06e1-b386-4029-8ea7-50d4bd22f737")
 	)
 	(junction
-		(at 77.47 44.45)
+		(at 91.44 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "69652c9b-1590-49a2-a57b-d7585e4bb263")
 	)
 	(junction
-		(at 228.6 35.56)
+		(at 242.57 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6ad63317-7659-4fbf-8b86-6eec991a772d")
 	)
 	(junction
-		(at 54.61 60.96)
+		(at 68.58 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6c326127-0b52-49a4-95c0-92ae8b2c20d8")
 	)
 	(junction
-		(at 77.47 60.96)
+		(at 91.44 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "740db16d-a168-4b4f-ad7b-5289ac8b9d90")
 	)
 	(junction
-		(at 60.96 34.29)
+		(at 74.93 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "807e8384-2bb4-44d5-bc42-aac894f0f722")
 	)
 	(junction
-		(at 15.24 82.55)
+		(at 29.21 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "87925376-b2c9-4c85-8dff-7c5e21d5d631")
 	)
 	(junction
-		(at 198.12 83.82)
+		(at 127 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "87e0edb3-fce7-4791-bbc4-d0e48e4d10a9")
 	)
 	(junction
-		(at 264.16 71.12)
+		(at 193.04 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8eccfa9c-b552-4821-ab99-1364ec312bc2")
 	)
 	(junction
-		(at 204.47 35.56)
+		(at 218.44 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a36a068c-fe32-45f8-a0a9-d813439b1a7f")
 	)
 	(junction
-		(at 19.05 87.63)
+		(at 33.02 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0ce6bbf-6eb8-4d6d-b8a6-9303cd99676e")
 	)
 	(junction
-		(at 62.23 60.96)
+		(at 76.2 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b1196de1-4b81-4c0d-bfba-663926d9eaec")
 	)
 	(junction
-		(at 73.66 41.91)
+		(at 87.63 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b1e56af0-04cd-4ea9-a262-d05d29f53714")
 	)
 	(junction
-		(at 78.74 34.29)
+		(at 92.71 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b505979e-6da6-474a-a089-54d5775651d7")
 	)
 	(junction
-		(at 113.03 76.2)
+		(at 127 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bd3f0d4d-8acc-4045-8105-a87697459df2")
 	)
 	(junction
-		(at 246.38 35.56)
+		(at 260.35 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bd9262c9-9e9d-447f-9285-502b059879c0")
 	)
 	(junction
-		(at 53.34 41.91)
+		(at 67.31 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c34dda4d-b93a-47cb-9c77-803dae890ad3")
 	)
 	(junction
-		(at 52.07 44.45)
+		(at 66.04 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cdae2ba4-7744-45bf-b1ce-01121907f9e6")
 	)
 	(junction
-		(at 69.85 60.96)
+		(at 83.82 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d9dfece9-6de0-47e1-b83b-94fb8b21fc95")
 	)
 	(junction
-		(at 83.82 60.96)
+		(at 97.79 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ee65111f-bee6-464d-8095-30e7530359cd")
 	)
 	(junction
-		(at 207.01 35.56)
+		(at 220.98 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eed33bda-fd91-4988-9043-cb1be8a90e87")
 	)
 	(junction
-		(at 170.18 44.45)
+		(at 184.15 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f66f77d5-76a1-4f7e-9ccb-0df8ec46810f")
 	)
 	(junction
-		(at 264.16 81.28)
+		(at 193.04 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fa6890b5-1108-4dbb-adc1-92284b900d73")
 	)
 	(no_connect
-		(at 30.48 97.79)
+		(at 44.45 93.98)
 		(uuid "18825220-27d4-40f7-995f-ecfdf2944d04")
 	)
 	(no_connect
-		(at 15.24 46.99)
+		(at 29.21 43.18)
 		(uuid "1e2c3f8b-d8c2-439b-9b41-1115f7dc44e9")
 	)
 	(no_connect
-		(at 50.8 39.37)
+		(at 64.77 35.56)
 		(uuid "88cc0110-b45a-401f-aefe-38fd74d658e8")
 	)
 	(no_connect
-		(at 66.04 85.09)
+		(at 80.01 81.28)
 		(uuid "8c2483f5-b3ee-408e-9f7e-b99b55ed93b5")
 	)
 	(wire
 		(pts
-			(xy 114.3 35.56) (xy 114.3 36.83)
+			(xy 128.27 31.75) (xy 128.27 33.02)
 		)
 		(stroke
 			(width 0)
@@ -4936,7 +4110,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 62.23) (xy 83.82 60.96)
+			(xy 97.79 58.42) (xy 97.79 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4946,7 +4120,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 46.99) (xy 207.01 45.72)
+			(xy 220.98 43.18) (xy 220.98 41.91)
 		)
 		(stroke
 			(width 0)
@@ -4956,7 +4130,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 76.2) (xy 101.6 57.15)
+			(xy 115.57 72.39) (xy 115.57 53.34)
 		)
 		(stroke
 			(width 0)
@@ -4966,7 +4140,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 88.9) (xy 218.44 90.17)
+			(xy 147.32 135.89) (xy 147.32 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4976,7 +4150,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 77.47) (xy 127 77.47)
+			(xy 139.7 73.66) (xy 140.97 73.66)
 		)
 		(stroke
 			(width 0)
@@ -4986,7 +4160,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 45.72) (xy 248.92 45.72)
+			(xy 242.57 41.91) (xy 262.89 41.91)
 		)
 		(stroke
 			(width 0)
@@ -4996,7 +4170,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 60.96) (xy 54.61 60.96)
+			(xy 66.04 57.15) (xy 68.58 57.15)
 		)
 		(stroke
 			(width 0)
@@ -5006,7 +4180,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 58.42) (xy 69.85 60.96)
+			(xy 83.82 54.61) (xy 83.82 57.15)
 		)
 		(stroke
 			(width 0)
@@ -5016,7 +4190,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 71.12) (xy 270.51 72.39)
+			(xy 199.39 118.11) (xy 199.39 119.38)
 		)
 		(stroke
 			(width 0)
@@ -5026,7 +4200,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 85.09) (xy 29.21 85.09)
+			(xy 44.45 81.28) (xy 43.18 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5036,7 +4210,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 44.45) (xy 91.44 44.45)
+			(xy 91.44 40.64) (xy 105.41 40.64)
 		)
 		(stroke
 			(width 0)
@@ -5046,7 +4220,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 86.36) (xy 87.63 87.63)
+			(xy 101.6 82.55) (xy 101.6 83.82)
 		)
 		(stroke
 			(width 0)
@@ -5056,7 +4230,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 86.36) (xy 81.28 87.63)
+			(xy 95.25 82.55) (xy 95.25 83.82)
 		)
 		(stroke
 			(width 0)
@@ -5066,7 +4240,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 73.66) (xy 198.12 74.93)
+			(xy 127 120.65) (xy 127 121.92)
 		)
 		(stroke
 			(width 0)
@@ -5076,7 +4250,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 60.96) (xy 69.85 60.96)
+			(xy 87.63 57.15) (xy 83.82 57.15)
 		)
 		(stroke
 			(width 0)
@@ -5086,7 +4260,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 82.55) (xy 204.47 83.82)
+			(xy 133.35 129.54) (xy 133.35 130.81)
 		)
 		(stroke
 			(width 0)
@@ -5096,7 +4270,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 35.56) (xy 207.01 35.56)
+			(xy 218.44 31.75) (xy 220.98 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5106,7 +4280,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 64.77) (xy 158.75 64.77)
+			(xy 171.45 60.96) (xy 172.72 60.96)
 		)
 		(stroke
 			(width 0)
@@ -5116,7 +4290,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 30.48) (xy 228.6 35.56)
+			(xy 242.57 26.67) (xy 242.57 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5126,17 +4300,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 96.52) (xy 158.75 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17987fa7-cb4d-4148-afc5-5e0b2b65c481")
-	)
-	(wire
-		(pts
-			(xy 15.24 83.82) (xy 15.24 82.55)
+			(xy 29.21 80.01) (xy 29.21 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5146,7 +4310,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 30.48) (xy 246.38 30.48)
+			(xy 259.08 26.67) (xy 260.35 26.67)
 		)
 		(stroke
 			(width 0)
@@ -5156,7 +4320,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 67.31) (xy 127 67.31)
+			(xy 139.7 63.5) (xy 140.97 63.5)
 		)
 		(stroke
 			(width 0)
@@ -5166,7 +4330,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 44.45) (xy 77.47 44.45)
+			(xy 66.04 40.64) (xy 91.44 40.64)
 		)
 		(stroke
 			(width 0)
@@ -5176,7 +4340,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 83.82) (xy 198.12 82.55)
+			(xy 127 130.81) (xy 127 129.54)
 		)
 		(stroke
 			(width 0)
@@ -5186,7 +4350,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 87.63) (xy 30.48 87.63)
+			(xy 33.02 83.82) (xy 44.45 83.82)
 		)
 		(stroke
 			(width 0)
@@ -5196,17 +4360,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 34.29) (xy 158.75 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f79c0d9-47c8-4bae-928f-b4552041be82")
-	)
-	(wire
-		(pts
-			(xy 158.75 24.13) (xy 158.75 34.29)
+			(xy 172.72 20.32) (xy 172.72 30.48)
 		)
 		(stroke
 			(width 0)
@@ -5216,7 +4370,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 44.45) (xy 161.29 43.18)
+			(xy 175.26 40.64) (xy 175.26 39.37)
 		)
 		(stroke
 			(width 0)
@@ -5226,7 +4380,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 95.25) (xy 78.74 96.52)
+			(xy 92.71 91.44) (xy 92.71 92.71)
 		)
 		(stroke
 			(width 0)
@@ -5236,7 +4390,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 41.91) (xy 53.34 41.91)
+			(xy 64.77 38.1) (xy 67.31 38.1)
 		)
 		(stroke
 			(width 0)
@@ -5246,7 +4400,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 76.2) (xy 219.71 76.2)
+			(xy 147.32 123.19) (xy 148.59 123.19)
 		)
 		(stroke
 			(width 0)
@@ -5256,7 +4410,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 35.56) (xy 186.69 45.72)
+			(xy 200.66 31.75) (xy 200.66 41.91)
 		)
 		(stroke
 			(width 0)
@@ -5266,7 +4420,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 25.4) (xy 52.07 44.45)
+			(xy 66.04 21.59) (xy 66.04 40.64)
 		)
 		(stroke
 			(width 0)
@@ -5276,7 +4430,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 48.26) (xy 114.3 48.26)
+			(xy 118.11 44.45) (xy 128.27 44.45)
 		)
 		(stroke
 			(width 0)
@@ -5286,7 +4440,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 73.66) (xy 219.71 73.66)
+			(xy 140.97 120.65) (xy 148.59 120.65)
 		)
 		(stroke
 			(width 0)
@@ -5296,7 +4450,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 57.15) (xy 113.03 57.15)
+			(xy 115.57 53.34) (xy 127 53.34)
 		)
 		(stroke
 			(width 0)
@@ -5306,7 +4460,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 43.18) (xy 170.18 44.45)
+			(xy 184.15 39.37) (xy 184.15 40.64)
 		)
 		(stroke
 			(width 0)
@@ -5316,7 +4470,17 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 46.99) (xy 62.23 46.99)
+			(xy 156.21 30.48) (xy 156.21 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "339a230d-bac4-45d4-be8c-de81db26b752")
+	)
+	(wire
+		(pts
+			(xy 64.77 43.18) (xy 76.2 43.18)
 		)
 		(stroke
 			(width 0)
@@ -5326,7 +4490,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 52.07) (xy 54.61 52.07)
+			(xy 64.77 48.26) (xy 68.58 48.26)
 		)
 		(stroke
 			(width 0)
@@ -5336,7 +4500,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 54.61) (xy 52.07 60.96)
+			(xy 66.04 50.8) (xy 66.04 57.15)
 		)
 		(stroke
 			(width 0)
@@ -5346,7 +4510,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 71.12) (xy 264.16 71.12)
+			(xy 184.15 118.11) (xy 193.04 118.11)
 		)
 		(stroke
 			(width 0)
@@ -5356,7 +4520,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 30.48) (xy 204.47 30.48)
+			(xy 217.17 26.67) (xy 218.44 26.67)
 		)
 		(stroke
 			(width 0)
@@ -5366,7 +4530,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 63.5) (xy 116.84 64.77)
+			(xy 130.81 59.69) (xy 130.81 60.96)
 		)
 		(stroke
 			(width 0)
@@ -5376,7 +4540,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 49.53) (xy 158.75 49.53)
+			(xy 171.45 45.72) (xy 172.72 45.72)
 		)
 		(stroke
 			(width 0)
@@ -5386,7 +4550,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 71.12) (xy 212.09 71.12)
+			(xy 148.59 118.11) (xy 140.97 118.11)
 		)
 		(stroke
 			(width 0)
@@ -5396,7 +4560,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 68.58) (xy 199.39 68.58)
+			(xy 127 115.57) (xy 128.27 115.57)
 		)
 		(stroke
 			(width 0)
@@ -5406,7 +4570,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 57.15) (xy 113.03 52.07)
+			(xy 127 53.34) (xy 127 48.26)
 		)
 		(stroke
 			(width 0)
@@ -5416,7 +4580,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 86.36) (xy 77.47 87.63)
+			(xy 91.44 82.55) (xy 91.44 83.82)
 		)
 		(stroke
 			(width 0)
@@ -5426,7 +4590,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 87.63) (xy 78.74 87.63)
+			(xy 91.44 83.82) (xy 92.71 83.82)
 		)
 		(stroke
 			(width 0)
@@ -5436,7 +4600,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 76.2) (xy 101.6 76.2)
+			(xy 127 72.39) (xy 115.57 72.39)
 		)
 		(stroke
 			(width 0)
@@ -5446,7 +4610,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 71.12) (xy 264.16 72.39)
+			(xy 193.04 118.11) (xy 193.04 119.38)
 		)
 		(stroke
 			(width 0)
@@ -5456,7 +4620,7 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 71.12) (xy 287.02 71.12)
+			(xy 212.09 118.11) (xy 215.9 118.11)
 		)
 		(stroke
 			(width 0)
@@ -5466,7 +4630,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 24.13) (xy 158.75 24.13)
+			(xy 173.99 20.32) (xy 172.72 20.32)
 		)
 		(stroke
 			(width 0)
@@ -5476,7 +4640,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 102.87) (xy 67.31 102.87)
+			(xy 80.01 99.06) (xy 81.28 99.06)
 		)
 		(stroke
 			(width 0)
@@ -5486,7 +4650,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 41.91) (xy 91.44 41.91)
+			(xy 87.63 38.1) (xy 105.41 38.1)
 		)
 		(stroke
 			(width 0)
@@ -5496,7 +4660,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 81.28) (xy 218.44 76.2)
+			(xy 147.32 128.27) (xy 147.32 123.19)
 		)
 		(stroke
 			(width 0)
@@ -5506,7 +4670,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 44.45) (xy 248.92 45.72)
+			(xy 262.89 40.64) (xy 262.89 41.91)
 		)
 		(stroke
 			(width 0)
@@ -5516,7 +4680,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 39.37) (xy 114.3 40.64)
+			(xy 128.27 35.56) (xy 128.27 36.83)
 		)
 		(stroke
 			(width 0)
@@ -5526,7 +4690,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 36.83) (xy 114.3 39.37)
+			(xy 128.27 33.02) (xy 128.27 35.56)
 		)
 		(stroke
 			(width 0)
@@ -5536,7 +4700,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 67.31) (xy 158.75 67.31)
+			(xy 171.45 63.5) (xy 172.72 63.5)
 		)
 		(stroke
 			(width 0)
@@ -5546,7 +4710,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 87.63) (xy 77.47 87.63)
+			(xy 80.01 83.82) (xy 91.44 83.82)
 		)
 		(stroke
 			(width 0)
@@ -5556,7 +4720,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 35.56) (xy 229.87 35.56)
+			(xy 242.57 31.75) (xy 243.84 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5566,7 +4730,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 44.45) (xy 170.18 44.45)
+			(xy 186.69 40.64) (xy 184.15 40.64)
 		)
 		(stroke
 			(width 0)
@@ -5576,7 +4740,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 35.56) (xy 207.01 36.83)
+			(xy 220.98 31.75) (xy 220.98 33.02)
 		)
 		(stroke
 			(width 0)
@@ -5586,7 +4750,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 90.17) (xy 30.48 90.17)
+			(xy 43.18 86.36) (xy 44.45 86.36)
 		)
 		(stroke
 			(width 0)
@@ -5596,7 +4760,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 77.47) (xy 67.31 82.55)
+			(xy 81.28 73.66) (xy 81.28 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5606,7 +4770,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 39.37) (xy 69.85 48.26)
+			(xy 83.82 35.56) (xy 83.82 44.45)
 		)
 		(stroke
 			(width 0)
@@ -5616,7 +4780,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 58.42) (xy 77.47 60.96)
+			(xy 91.44 54.61) (xy 91.44 57.15)
 		)
 		(stroke
 			(width 0)
@@ -5626,7 +4790,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 41.91) (xy 73.66 41.91)
+			(xy 67.31 38.1) (xy 87.63 38.1)
 		)
 		(stroke
 			(width 0)
@@ -5636,7 +4800,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 54.61) (xy 158.75 54.61)
+			(xy 171.45 50.8) (xy 172.72 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5646,7 +4810,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 81.28) (xy 264.16 82.55)
+			(xy 193.04 128.27) (xy 193.04 129.54)
 		)
 		(stroke
 			(width 0)
@@ -5656,7 +4820,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 83.82) (xy 198.12 85.09)
+			(xy 127 130.81) (xy 127 132.08)
 		)
 		(stroke
 			(width 0)
@@ -5666,7 +4830,7 @@
 	)
 	(wire
 		(pts
-			(xy 15.24 92.71) (xy 19.05 92.71)
+			(xy 29.21 88.9) (xy 33.02 88.9)
 		)
 		(stroke
 			(width 0)
@@ -5676,7 +4840,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 30.48) (xy 228.6 30.48)
+			(xy 243.84 26.67) (xy 242.57 26.67)
 		)
 		(stroke
 			(width 0)
@@ -5686,7 +4850,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 73.66) (xy 198.12 68.58)
+			(xy 127 120.65) (xy 127 115.57)
 		)
 		(stroke
 			(width 0)
@@ -5696,7 +4860,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 34.29) (xy 78.74 25.4)
+			(xy 92.71 30.48) (xy 92.71 21.59)
 		)
 		(stroke
 			(width 0)
@@ -5706,7 +4870,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 22.86) (xy 53.34 41.91)
+			(xy 67.31 19.05) (xy 67.31 38.1)
 		)
 		(stroke
 			(width 0)
@@ -5716,7 +4880,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 73.66) (xy 212.09 73.66)
+			(xy 133.35 120.65) (xy 140.97 120.65)
 		)
 		(stroke
 			(width 0)
@@ -5726,7 +4890,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 77.47) (xy 76.2 77.47)
+			(xy 91.44 73.66) (xy 90.17 73.66)
 		)
 		(stroke
 			(width 0)
@@ -5736,7 +4900,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 71.12) (xy 275.59 71.12)
+			(xy 201.93 118.11) (xy 204.47 118.11)
 		)
 		(stroke
 			(width 0)
@@ -5746,7 +4910,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 60.96) (xy 69.85 60.96)
+			(xy 76.2 57.15) (xy 83.82 57.15)
 		)
 		(stroke
 			(width 0)
@@ -5756,7 +4920,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 76.2) (xy 116.84 72.39)
+			(xy 130.81 72.39) (xy 130.81 68.58)
 		)
 		(stroke
 			(width 0)
@@ -5766,7 +4930,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 62.23) (xy 127 62.23)
+			(xy 139.7 58.42) (xy 140.97 58.42)
 		)
 		(stroke
 			(width 0)
@@ -5776,7 +4940,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 35.56) (xy 187.96 35.56)
+			(xy 200.66 31.75) (xy 201.93 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5786,17 +4950,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 95.25) (xy 157.48 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74acaaf3-bf5a-4ff9-97ab-4a9cf87342c4")
-	)
-	(wire
-		(pts
-			(xy 186.69 30.48) (xy 186.69 35.56)
+			(xy 200.66 26.67) (xy 200.66 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5806,7 +4960,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 34.29) (xy 83.82 34.29)
+			(xy 92.71 30.48) (xy 97.79 30.48)
 		)
 		(stroke
 			(width 0)
@@ -5816,7 +4970,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 52.07) (xy 127 52.07)
+			(xy 127 48.26) (xy 140.97 48.26)
 		)
 		(stroke
 			(width 0)
@@ -5826,7 +4980,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 85.09) (xy 19.05 87.63)
+			(xy 33.02 81.28) (xy 33.02 83.82)
 		)
 		(stroke
 			(width 0)
@@ -5836,7 +4990,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 87.63) (xy 87.63 87.63)
+			(xy 102.87 83.82) (xy 101.6 83.82)
 		)
 		(stroke
 			(width 0)
@@ -5846,7 +5000,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 76.2) (xy 116.84 76.2)
+			(xy 127 72.39) (xy 130.81 72.39)
 		)
 		(stroke
 			(width 0)
@@ -5856,7 +5010,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 87.63) (xy 158.75 87.63)
+			(xy 171.45 83.82) (xy 172.72 83.82)
 		)
 		(stroke
 			(width 0)
@@ -5866,7 +5020,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 34.29) (xy 161.29 34.29)
+			(xy 172.72 30.48) (xy 175.26 30.48)
 		)
 		(stroke
 			(width 0)
@@ -5876,7 +5030,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 35.56) (xy 203.2 35.56)
+			(xy 218.44 31.75) (xy 217.17 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5886,7 +5040,7 @@
 	)
 	(wire
 		(pts
-			(xy 287.02 71.12) (xy 287.02 72.39)
+			(xy 215.9 118.11) (xy 215.9 119.38)
 		)
 		(stroke
 			(width 0)
@@ -5896,7 +5050,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 35.56) (xy 210.82 35.56)
+			(xy 220.98 31.75) (xy 224.79 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5906,7 +5060,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 54.61) (xy 52.07 54.61)
+			(xy 64.77 50.8) (xy 66.04 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5916,7 +5070,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 39.37) (xy 69.85 39.37)
+			(xy 74.93 35.56) (xy 83.82 35.56)
 		)
 		(stroke
 			(width 0)
@@ -5926,7 +5080,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 101.6) (xy 29.21 92.71)
+			(xy 43.18 97.79) (xy 43.18 88.9)
 		)
 		(stroke
 			(width 0)
@@ -5936,7 +5090,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 46.99) (xy 62.23 52.07)
+			(xy 76.2 43.18) (xy 76.2 48.26)
 		)
 		(stroke
 			(width 0)
@@ -5946,7 +5100,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 49.53) (xy 127 49.53)
+			(xy 139.7 45.72) (xy 140.97 45.72)
 		)
 		(stroke
 			(width 0)
@@ -5956,7 +5110,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 90.17) (xy 175.26 90.17)
+			(xy 190.5 86.36) (xy 189.23 86.36)
 		)
 		(stroke
 			(width 0)
@@ -5966,7 +5120,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 73.66) (xy 204.47 74.93)
+			(xy 133.35 120.65) (xy 133.35 121.92)
 		)
 		(stroke
 			(width 0)
@@ -5976,7 +5130,7 @@
 	)
 	(wire
 		(pts
-			(xy 15.24 41.91) (xy 13.97 41.91)
+			(xy 29.21 38.1) (xy 27.94 38.1)
 		)
 		(stroke
 			(width 0)
@@ -5986,7 +5140,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 35.56) (xy 252.73 35.56)
+			(xy 262.89 31.75) (xy 266.7 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5996,7 +5150,7 @@
 	)
 	(wire
 		(pts
-			(xy 15.24 91.44) (xy 15.24 92.71)
+			(xy 29.21 87.63) (xy 29.21 88.9)
 		)
 		(stroke
 			(width 0)
@@ -6006,7 +5160,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 90.17) (xy 176.53 91.44)
+			(xy 190.5 86.36) (xy 190.5 87.63)
 		)
 		(stroke
 			(width 0)
@@ -6016,7 +5170,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 25.4) (xy 114.3 27.94)
+			(xy 128.27 21.59) (xy 128.27 24.13)
 		)
 		(stroke
 			(width 0)
@@ -6026,7 +5180,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 83.82) (xy 256.54 90.17)
+			(xy 185.42 130.81) (xy 185.42 137.16)
 		)
 		(stroke
 			(width 0)
@@ -6036,7 +5190,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 44.45) (xy 52.07 44.45)
+			(xy 64.77 40.64) (xy 66.04 40.64)
 		)
 		(stroke
 			(width 0)
@@ -6046,7 +5200,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 87.63) (xy 81.28 87.63)
+			(xy 92.71 83.82) (xy 95.25 83.82)
 		)
 		(stroke
 			(width 0)
@@ -6056,7 +5210,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 81.28) (xy 264.16 81.28)
+			(xy 199.39 128.27) (xy 193.04 128.27)
 		)
 		(stroke
 			(width 0)
@@ -6066,7 +5220,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 77.47) (xy 77.47 78.74)
+			(xy 91.44 73.66) (xy 91.44 74.93)
 		)
 		(stroke
 			(width 0)
@@ -6076,7 +5230,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 71.12) (xy 212.09 73.66)
+			(xy 140.97 118.11) (xy 140.97 120.65)
 		)
 		(stroke
 			(width 0)
@@ -6086,7 +5240,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 64.77) (xy 127 64.77)
+			(xy 139.7 60.96) (xy 140.97 60.96)
 		)
 		(stroke
 			(width 0)
@@ -6096,7 +5250,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 82.55) (xy 127 82.55)
+			(xy 139.7 78.74) (xy 140.97 78.74)
 		)
 		(stroke
 			(width 0)
@@ -6106,7 +5260,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 90.17) (xy 166.37 90.17)
+			(xy 181.61 86.36) (xy 180.34 86.36)
 		)
 		(stroke
 			(width 0)
@@ -6116,7 +5270,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 72.39) (xy 127 72.39)
+			(xy 139.7 68.58) (xy 140.97 68.58)
 		)
 		(stroke
 			(width 0)
@@ -6126,7 +5280,7 @@
 	)
 	(wire
 		(pts
-			(xy 15.24 44.45) (xy 12.7 44.45)
+			(xy 29.21 40.64) (xy 26.67 40.64)
 		)
 		(stroke
 			(width 0)
@@ -6136,7 +5290,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 44.45) (xy 207.01 45.72)
+			(xy 220.98 40.64) (xy 220.98 41.91)
 		)
 		(stroke
 			(width 0)
@@ -6146,7 +5300,7 @@
 	)
 	(wire
 		(pts
-			(xy 13.97 41.91) (xy 13.97 25.4)
+			(xy 27.94 38.1) (xy 27.94 21.59)
 		)
 		(stroke
 			(width 0)
@@ -6156,7 +5310,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 60.96) (xy 62.23 60.96)
+			(xy 68.58 57.15) (xy 76.2 57.15)
 		)
 		(stroke
 			(width 0)
@@ -6166,7 +5320,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 57.15) (xy 158.75 57.15)
+			(xy 171.45 53.34) (xy 172.72 53.34)
 		)
 		(stroke
 			(width 0)
@@ -6176,7 +5330,7 @@
 	)
 	(wire
 		(pts
-			(xy 6.35 39.37) (xy 15.24 39.37)
+			(xy 20.32 35.56) (xy 29.21 35.56)
 		)
 		(stroke
 			(width 0)
@@ -6186,7 +5340,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 104.14) (xy 25.4 105.41)
+			(xy 101.6 85.09) (xy 101.6 86.36)
 		)
 		(stroke
 			(width 0)
@@ -6196,7 +5350,7 @@
 	)
 	(wire
 		(pts
-			(xy 12.7 22.86) (xy 53.34 22.86)
+			(xy 26.67 19.05) (xy 67.31 19.05)
 		)
 		(stroke
 			(width 0)
@@ -6206,7 +5360,17 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 90.17) (xy 158.75 90.17)
+			(xy 156.21 30.48) (xy 172.72 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a709b643-f9f1-42fb-adf1-79bbcab53177")
+	)
+	(wire
+		(pts
+			(xy 171.45 86.36) (xy 172.72 86.36)
 		)
 		(stroke
 			(width 0)
@@ -6216,7 +5380,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 64.77) (xy 273.05 71.12)
+			(xy 201.93 111.76) (xy 201.93 118.11)
 		)
 		(stroke
 			(width 0)
@@ -6226,7 +5390,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 46.99) (xy 248.92 45.72)
+			(xy 262.89 43.18) (xy 262.89 41.91)
 		)
 		(stroke
 			(width 0)
@@ -6236,7 +5400,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 44.45) (xy 172.72 45.72)
+			(xy 186.69 40.64) (xy 186.69 41.91)
 		)
 		(stroke
 			(width 0)
@@ -6246,7 +5410,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 83.82) (xy 198.12 83.82)
+			(xy 133.35 130.81) (xy 127 130.81)
 		)
 		(stroke
 			(width 0)
@@ -6256,7 +5420,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 39.37) (xy 114.3 39.37)
+			(xy 125.73 35.56) (xy 128.27 35.56)
 		)
 		(stroke
 			(width 0)
@@ -6266,7 +5430,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 71.12) (xy 270.51 71.12)
+			(xy 193.04 118.11) (xy 199.39 118.11)
 		)
 		(stroke
 			(width 0)
@@ -6276,7 +5440,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 34.29) (xy 170.18 35.56)
+			(xy 184.15 30.48) (xy 184.15 31.75)
 		)
 		(stroke
 			(width 0)
@@ -6286,7 +5450,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 31.75) (xy 170.18 34.29)
+			(xy 184.15 27.94) (xy 184.15 30.48)
 		)
 		(stroke
 			(width 0)
@@ -6296,7 +5460,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 92.71) (xy 30.48 92.71)
+			(xy 43.18 88.9) (xy 44.45 88.9)
 		)
 		(stroke
 			(width 0)
@@ -6306,7 +5470,7 @@
 	)
 	(wire
 		(pts
-			(xy 287.02 80.01) (xy 287.02 82.55)
+			(xy 215.9 127) (xy 215.9 129.54)
 		)
 		(stroke
 			(width 0)
@@ -6316,7 +5480,7 @@
 	)
 	(wire
 		(pts
-			(xy 6.35 46.99) (xy 6.35 48.26)
+			(xy 20.32 43.18) (xy 20.32 44.45)
 		)
 		(stroke
 			(width 0)
@@ -6326,7 +5490,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 69.85) (xy 127 69.85)
+			(xy 139.7 66.04) (xy 140.97 66.04)
 		)
 		(stroke
 			(width 0)
@@ -6336,7 +5500,7 @@
 	)
 	(wire
 		(pts
-			(xy 15.24 93.98) (xy 15.24 92.71)
+			(xy 29.21 90.17) (xy 29.21 88.9)
 		)
 		(stroke
 			(width 0)
@@ -6346,7 +5510,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 85.09) (xy 127 85.09)
+			(xy 139.7 81.28) (xy 140.97 81.28)
 		)
 		(stroke
 			(width 0)
@@ -6356,27 +5520,7 @@
 	)
 	(wire
 		(pts
-			(xy 276.86 45.72) (xy 275.59 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c436e6af-6213-49f5-a32d-6a3ec6f865d4")
-	)
-	(wire
-		(pts
-			(xy 276.86 43.18) (xy 275.59 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c67a423c-7a5e-4712-b58a-46661ee35153")
-	)
-	(wire
-		(pts
-			(xy 19.05 90.17) (xy 21.59 90.17)
+			(xy 33.02 86.36) (xy 35.56 86.36)
 		)
 		(stroke
 			(width 0)
@@ -6386,7 +5530,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 34.29) (xy 170.18 34.29)
+			(xy 175.26 30.48) (xy 184.15 30.48)
 		)
 		(stroke
 			(width 0)
@@ -6396,7 +5540,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 80.01) (xy 127 80.01)
+			(xy 139.7 76.2) (xy 140.97 76.2)
 		)
 		(stroke
 			(width 0)
@@ -6406,7 +5550,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 69.85) (xy 158.75 69.85)
+			(xy 171.45 66.04) (xy 172.72 66.04)
 		)
 		(stroke
 			(width 0)
@@ -6416,7 +5560,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 90.17) (xy 127 90.17)
+			(xy 139.7 86.36) (xy 140.97 86.36)
 		)
 		(stroke
 			(width 0)
@@ -6426,7 +5570,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 35.56) (xy 248.92 35.56)
+			(xy 260.35 31.75) (xy 262.89 31.75)
 		)
 		(stroke
 			(width 0)
@@ -6436,7 +5580,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 90.17) (xy 19.05 92.71)
+			(xy 33.02 86.36) (xy 33.02 88.9)
 		)
 		(stroke
 			(width 0)
@@ -6446,7 +5590,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 76.2) (xy 113.03 77.47)
+			(xy 127 72.39) (xy 127 73.66)
 		)
 		(stroke
 			(width 0)
@@ -6456,7 +5600,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 83.82) (xy 256.54 83.82)
+			(xy 184.15 130.81) (xy 185.42 130.81)
 		)
 		(stroke
 			(width 0)
@@ -6466,7 +5610,7 @@
 	)
 	(wire
 		(pts
-			(xy 13.97 25.4) (xy 52.07 25.4)
+			(xy 27.94 21.59) (xy 66.04 21.59)
 		)
 		(stroke
 			(width 0)
@@ -6476,7 +5620,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 82.55) (xy 66.04 82.55)
+			(xy 81.28 78.74) (xy 80.01 78.74)
 		)
 		(stroke
 			(width 0)
@@ -6486,7 +5630,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 48.26) (xy 104.14 49.53)
+			(xy 118.11 44.45) (xy 118.11 45.72)
 		)
 		(stroke
 			(width 0)
@@ -6496,7 +5640,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 35.56) (xy 248.92 36.83)
+			(xy 262.89 31.75) (xy 262.89 33.02)
 		)
 		(stroke
 			(width 0)
@@ -6506,7 +5650,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 104.14) (xy 26.67 104.14)
+			(xy 101.6 85.09) (xy 102.87 85.09)
 		)
 		(stroke
 			(width 0)
@@ -6516,7 +5660,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 35.56) (xy 228.6 45.72)
+			(xy 242.57 31.75) (xy 242.57 41.91)
 		)
 		(stroke
 			(width 0)
@@ -6526,7 +5670,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 30.48) (xy 246.38 35.56)
+			(xy 260.35 26.67) (xy 260.35 31.75)
 		)
 		(stroke
 			(width 0)
@@ -6536,7 +5680,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 59.69) (xy 158.75 59.69)
+			(xy 171.45 55.88) (xy 172.72 55.88)
 		)
 		(stroke
 			(width 0)
@@ -6546,7 +5690,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 85.09) (xy 19.05 85.09)
+			(xy 35.56 81.28) (xy 33.02 81.28)
 		)
 		(stroke
 			(width 0)
@@ -6556,7 +5700,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 60.96) (xy 77.47 60.96)
+			(xy 97.79 57.15) (xy 91.44 57.15)
 		)
 		(stroke
 			(width 0)
@@ -6566,7 +5710,7 @@
 	)
 	(wire
 		(pts
-			(xy 12.7 44.45) (xy 12.7 22.86)
+			(xy 26.67 40.64) (xy 26.67 19.05)
 		)
 		(stroke
 			(width 0)
@@ -6576,7 +5720,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 73.66) (xy 204.47 73.66)
+			(xy 127 120.65) (xy 133.35 120.65)
 		)
 		(stroke
 			(width 0)
@@ -6586,7 +5730,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 36.83) (xy 127 36.83)
+			(xy 128.27 33.02) (xy 140.97 33.02)
 		)
 		(stroke
 			(width 0)
@@ -6596,7 +5740,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 87.63) (xy 19.05 90.17)
+			(xy 33.02 83.82) (xy 33.02 86.36)
 		)
 		(stroke
 			(width 0)
@@ -6606,7 +5750,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 57.15) (xy 127 57.15)
+			(xy 139.7 53.34) (xy 140.97 53.34)
 		)
 		(stroke
 			(width 0)
@@ -6616,7 +5760,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 63.5) (xy 114.3 63.5)
+			(xy 130.81 59.69) (xy 128.27 59.69)
 		)
 		(stroke
 			(width 0)
@@ -6626,7 +5770,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 54.61) (xy 83.82 60.96)
+			(xy 97.79 50.8) (xy 97.79 57.15)
 		)
 		(stroke
 			(width 0)
@@ -6636,7 +5780,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 35.56) (xy 161.29 34.29)
+			(xy 175.26 31.75) (xy 175.26 30.48)
 		)
 		(stroke
 			(width 0)
@@ -6646,7 +5790,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 30.48) (xy 204.47 35.56)
+			(xy 218.44 26.67) (xy 218.44 31.75)
 		)
 		(stroke
 			(width 0)
@@ -6656,7 +5800,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 59.69) (xy 62.23 60.96)
+			(xy 76.2 55.88) (xy 76.2 57.15)
 		)
 		(stroke
 			(width 0)
@@ -6666,7 +5810,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 87.63) (xy 127 87.63)
+			(xy 139.7 83.82) (xy 140.97 83.82)
 		)
 		(stroke
 			(width 0)
@@ -6676,7 +5820,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 62.23) (xy 158.75 62.23)
+			(xy 171.45 58.42) (xy 172.72 58.42)
 		)
 		(stroke
 			(width 0)
@@ -6686,7 +5830,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 34.29) (xy 83.82 46.99)
+			(xy 97.79 30.48) (xy 97.79 43.18)
 		)
 		(stroke
 			(width 0)
@@ -6696,7 +5840,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 25.4) (xy 80.01 25.4)
+			(xy 92.71 21.59) (xy 93.98 21.59)
 		)
 		(stroke
 			(width 0)
@@ -6706,7 +5850,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 34.29) (xy 60.96 34.29)
+			(xy 64.77 30.48) (xy 74.93 30.48)
 		)
 		(stroke
 			(width 0)
@@ -6716,7 +5860,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 77.47) (xy 68.58 77.47)
+			(xy 81.28 73.66) (xy 82.55 73.66)
 		)
 		(stroke
 			(width 0)
@@ -6726,7 +5870,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 102.87) (xy 67.31 104.14)
+			(xy 81.28 99.06) (xy 81.28 100.33)
 		)
 		(stroke
 			(width 0)
@@ -6736,7 +5880,17 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 59.69) (xy 127 59.69)
+			(xy 140.97 33.02) (xy 140.97 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e68855a3-0a5f-4d5f-a485-dc9b3cf469d2")
+	)
+	(wire
+		(pts
+			(xy 139.7 55.88) (xy 140.97 55.88)
 		)
 		(stroke
 			(width 0)
@@ -6746,7 +5900,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 34.29) (xy 63.5 34.29)
+			(xy 74.93 30.48) (xy 77.47 30.48)
 		)
 		(stroke
 			(width 0)
@@ -6756,7 +5910,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 34.29) (xy 60.96 39.37)
+			(xy 74.93 30.48) (xy 74.93 35.56)
 		)
 		(stroke
 			(width 0)
@@ -6766,7 +5920,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 71.12) (xy 273.05 71.12)
+			(xy 199.39 118.11) (xy 201.93 118.11)
 		)
 		(stroke
 			(width 0)
@@ -6776,7 +5930,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 34.29) (xy 78.74 34.29)
+			(xy 87.63 30.48) (xy 92.71 30.48)
 		)
 		(stroke
 			(width 0)
@@ -6786,7 +5940,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 45.72) (xy 207.01 45.72)
+			(xy 200.66 41.91) (xy 220.98 41.91)
 		)
 		(stroke
 			(width 0)
@@ -6796,7 +5950,7 @@
 	)
 	(wire
 		(pts
-			(xy 12.7 82.55) (xy 15.24 82.55)
+			(xy 26.67 78.74) (xy 29.21 78.74)
 		)
 		(stroke
 			(width 0)
@@ -6806,7 +5960,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 35.56) (xy 245.11 35.56)
+			(xy 260.35 31.75) (xy 259.08 31.75)
 		)
 		(stroke
 			(width 0)
@@ -6816,7 +5970,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 44.45) (xy 161.29 44.45)
+			(xy 184.15 40.64) (xy 175.26 40.64)
 		)
 		(stroke
 			(width 0)
@@ -6826,7 +5980,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 74.93) (xy 127 74.93)
+			(xy 139.7 71.12) (xy 140.97 71.12)
 		)
 		(stroke
 			(width 0)
@@ -6836,7 +5990,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 101.6) (xy 29.21 101.6)
+			(xy 36.83 97.79) (xy 43.18 97.79)
 		)
 		(stroke
 			(width 0)
@@ -6846,7 +6000,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 80.01) (xy 270.51 81.28)
+			(xy 199.39 127) (xy 199.39 128.27)
 		)
 		(stroke
 			(width 0)
@@ -6856,7 +6010,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 58.42) (xy 73.66 60.96)
+			(xy 87.63 54.61) (xy 87.63 57.15)
 		)
 		(stroke
 			(width 0)
@@ -6866,7 +6020,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 52.07) (xy 158.75 52.07)
+			(xy 171.45 48.26) (xy 172.72 48.26)
 		)
 		(stroke
 			(width 0)
@@ -6876,7 +6030,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 81.28) (xy 264.16 80.01)
+			(xy 193.04 128.27) (xy 193.04 127)
 		)
 		(stroke
 			(width 0)
@@ -6886,7 +6040,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 30.48) (xy 186.69 30.48)
+			(xy 201.93 26.67) (xy 200.66 26.67)
 		)
 		(stroke
 			(width 0)
@@ -6896,7 +6050,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 52.07) (xy 54.61 60.96)
+			(xy 68.58 48.26) (xy 68.58 57.15)
 		)
 		(stroke
 			(width 0)
@@ -6906,7 +6060,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 44.45) (xy 77.47 48.26)
+			(xy 91.44 40.64) (xy 91.44 44.45)
 		)
 		(stroke
 			(width 0)
@@ -6916,7 +6070,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 85.09) (xy 113.03 86.36)
+			(xy 127 81.28) (xy 127 82.55)
 		)
 		(stroke
 			(width 0)
@@ -6926,7 +6080,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 54.61) (xy 127 54.61)
+			(xy 139.7 50.8) (xy 140.97 50.8)
 		)
 		(stroke
 			(width 0)
@@ -6936,7 +6090,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 60.96) (xy 73.66 60.96)
+			(xy 91.44 57.15) (xy 87.63 57.15)
 		)
 		(stroke
 			(width 0)
@@ -6946,7 +6100,7 @@
 	)
 	(wire
 		(pts
-			(xy 15.24 82.55) (xy 30.48 82.55)
+			(xy 29.21 78.74) (xy 44.45 78.74)
 		)
 		(stroke
 			(width 0)
@@ -6956,7 +6110,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 41.91) (xy 73.66 48.26)
+			(xy 87.63 38.1) (xy 87.63 44.45)
 		)
 		(stroke
 			(width 0)
@@ -6965,7 +6119,7 @@
 		(uuid "ff080f4b-96e9-4d29-9aec-1d18677064c8")
 	)
 	(label "CC1"
-		(at 7.62 39.37 0)
+		(at 21.59 35.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6975,7 +6129,7 @@
 		(uuid "be0ed73d-3c1c-40d7-b3fa-fbe20e4013f4")
 	)
 	(label "CC2"
-		(at 57.15 46.99 0)
+		(at 71.12 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6985,7 +6139,7 @@
 		(uuid "c97ba03b-ed3a-45f5-8912-0cc6b5b4b20e")
 	)
 	(label "SHEILD"
-		(at 52.07 52.07 0)
+		(at 66.04 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6996,7 +6150,7 @@
 	)
 	(global_label "GAMMA"
 		(shape input)
-		(at 125.73 80.01 180)
+		(at 139.7 76.2 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7006,7 +6160,7 @@
 		)
 		(uuid "0311df02-deda-4221-8375-7df7b28643f6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 116.4742 80.01 0)
+			(at 130.4442 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7020,7 +6174,7 @@
 	)
 	(global_label "VCC_3V3"
 		(shape input)
-		(at 273.05 64.77 0)
+		(at 201.93 111.76 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7030,7 +6184,7 @@
 		)
 		(uuid "044d7b89-9111-41a9-b5e9-d20fb945011e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 284.0596 64.77 0)
+			(at 212.9396 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7044,7 +6198,7 @@
 	)
 	(global_label "HEART"
 		(shape input)
-		(at 158.75 52.07 0)
+		(at 172.72 48.26 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7054,7 +6208,7 @@
 		)
 		(uuid "08887d1c-28c0-4bed-ae21-6cd1d6324e9b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 167.4615 52.07 0)
+			(at 181.4315 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7068,7 +6222,7 @@
 	)
 	(global_label "VRY2"
 		(shape input)
-		(at 125.73 69.85 180)
+		(at 139.7 66.04 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7078,7 +6232,7 @@
 		)
 		(uuid "08a3c8ce-302e-42de-b78f-fa6dd101fdd2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.1675 69.85 0)
+			(at 132.1375 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7092,7 +6246,7 @@
 	)
 	(global_label "ALPHA"
 		(shape input)
-		(at 158.75 69.85 0)
+		(at 172.72 66.04 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7102,7 +6256,7 @@
 		)
 		(uuid "0ef06d6d-db8c-488b-8dad-c61c1cfd8629")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 167.4616 69.85 0)
+			(at 181.4316 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7116,7 +6270,7 @@
 	)
 	(global_label "VRX1"
 		(shape input)
-		(at 125.73 62.23 180)
+		(at 139.7 58.42 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7126,7 +6280,7 @@
 		)
 		(uuid "1c8963e4-92c1-4f5a-9f93-b6fbad183ffc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.0466 62.23 0)
+			(at 132.0166 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7140,7 +6294,7 @@
 	)
 	(global_label "I2C_SDA"
 		(shape input)
-		(at 125.73 57.15 180)
+		(at 139.7 53.34 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7150,7 +6304,7 @@
 		)
 		(uuid "2165345e-3e78-4afa-9ba8-7a5c87fd7303")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 115.2042 57.15 0)
+			(at 129.1742 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7164,7 +6318,7 @@
 	)
 	(global_label "POT1"
 		(shape input)
-		(at 125.73 72.39 180)
+		(at 139.7 68.58 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7174,7 +6328,7 @@
 		)
 		(uuid "2321033d-e572-4945-a162-8791b018504d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.0466 72.39 0)
+			(at 132.0166 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7188,7 +6342,7 @@
 	)
 	(global_label "VRX2"
 		(shape input)
-		(at 125.73 67.31 180)
+		(at 139.7 63.5 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7198,7 +6352,7 @@
 		)
 		(uuid "47c3d8ca-6691-4ce8-b643-693adbbe405f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.0466 67.31 0)
+			(at 132.0166 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7212,7 +6366,7 @@
 	)
 	(global_label "THETA"
 		(shape input)
-		(at 125.73 77.47 180)
+		(at 139.7 73.66 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7222,7 +6376,7 @@
 		)
 		(uuid "48fd2f89-b00b-4293-921a-92c1ece1940e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 117.3209 77.47 0)
+			(at 131.2909 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7236,7 +6390,7 @@
 	)
 	(global_label "VCC_5V"
 		(shape input)
-		(at 80.01 25.4 0)
+		(at 93.98 21.59 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7246,7 +6400,7 @@
 		)
 		(uuid "494424c0-d0fd-4550-9a37-248fe8915a77")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 89.8101 25.4 0)
+			(at 103.7801 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7260,7 +6414,7 @@
 	)
 	(global_label "ESP_3V3"
 		(shape input)
-		(at 160.02 24.13 0)
+		(at 173.99 20.32 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7270,7 +6424,7 @@
 		)
 		(uuid "4949f834-440f-4985-8eea-cae0e741772a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 171.0295 24.13 0)
+			(at 184.9995 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7284,7 +6438,7 @@
 	)
 	(global_label "S_in"
 		(shape input)
-		(at 276.86 43.18 0)
+		(at 222.25 68.58 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7294,7 +6448,7 @@
 		)
 		(uuid "4ffc77a9-6933-45b7-b523-79115cbe3107")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 283.6967 43.18 0)
+			(at 229.0867 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7308,7 +6462,7 @@
 	)
 	(global_label "QUARTER"
 		(shape input)
-		(at 158.75 67.31 0)
+		(at 172.72 63.5 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7318,7 +6472,7 @@
 		)
 		(uuid "50c9f106-18ff-4e9e-87a0-62b51e1645a5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 170.062 67.31 0)
+			(at 184.032 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7332,7 +6486,7 @@
 	)
 	(global_label "D+"
 		(shape input)
-		(at 158.75 57.15 0)
+		(at 172.72 53.34 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7342,7 +6496,7 @@
 		)
 		(uuid "550ee09a-7238-4812-8ef4-f1dd688fc765")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 164.4982 57.15 0)
+			(at 178.4682 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7356,7 +6510,7 @@
 	)
 	(global_label "EPSILON"
 		(shape input)
-		(at 125.73 82.55 180)
+		(at 139.7 78.74 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7366,7 +6520,7 @@
 		)
 		(uuid "65b53ac9-97cb-4230-b517-7505eb7f5cb0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 114.9018 82.55 0)
+			(at 128.8718 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7380,7 +6534,7 @@
 	)
 	(global_label "VRY1"
 		(shape input)
-		(at 125.73 64.77 180)
+		(at 139.7 60.96 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7390,7 +6544,7 @@
 		)
 		(uuid "6c7371a4-e028-4d44-9728-c100c32bff39")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.1675 64.77 0)
+			(at 132.1375 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7404,7 +6558,7 @@
 	)
 	(global_label "VCC_3V3"
 		(shape input)
-		(at 170.18 31.75 0)
+		(at 184.15 27.94 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7414,7 +6568,7 @@
 		)
 		(uuid "6d0c9ad9-3599-4af9-880a-9fd9a63ccd22")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 181.1896 31.75 0)
+			(at 195.1596 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7428,7 +6582,7 @@
 	)
 	(global_label "VCC_5V"
 		(shape input)
-		(at 12.7 82.55 180)
+		(at 26.67 78.74 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7438,7 +6592,7 @@
 		)
 		(uuid "6fa8f1d6-4f81-4c10-885c-7816fbaf65d0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 2.8999 82.55 0)
+			(at 16.8699 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7452,7 +6606,7 @@
 	)
 	(global_label "POT2"
 		(shape input)
-		(at 125.73 74.93 180)
+		(at 139.7 71.12 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7462,7 +6616,7 @@
 		)
 		(uuid "783046af-ca3b-4509-a7fe-f84b57f6374f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.0466 74.93 0)
+			(at 132.0166 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7476,7 +6630,7 @@
 	)
 	(global_label "D-"
 		(shape input)
-		(at 158.75 54.61 0)
+		(at 172.72 50.8 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7486,7 +6640,7 @@
 		)
 		(uuid "89873ea0-a139-44cf-bebc-f482fccd0e58")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 164.4982 54.61 0)
+			(at 178.4682 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7500,7 +6654,7 @@
 	)
 	(global_label "D+"
 		(shape input)
-		(at 91.44 44.45 0)
+		(at 105.41 40.64 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7510,7 +6664,7 @@
 		)
 		(uuid "9180be4e-5203-4be1-9de0-5b034da82893")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 97.1882 44.45 0)
+			(at 111.1582 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7524,7 +6678,7 @@
 	)
 	(global_label "EIGHTH"
 		(shape input)
-		(at 125.73 87.63 180)
+		(at 139.7 83.82 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7534,7 +6688,7 @@
 		)
 		(uuid "9bf52799-f179-41b2-82d3-09082f6a179d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 116.1718 87.63 0)
+			(at 130.1418 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7548,7 +6702,7 @@
 	)
 	(global_label "WHOLE"
 		(shape input)
-		(at 158.75 62.23 0)
+		(at 172.72 58.42 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7558,7 +6712,7 @@
 		)
 		(uuid "9e6a0045-2faa-449b-8057-80a8b59fd26e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 167.9453 62.23 0)
+			(at 181.9153 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7572,7 +6726,7 @@
 	)
 	(global_label "BETA"
 		(shape input)
-		(at 158.75 87.63 0)
+		(at 172.72 83.82 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7582,7 +6736,7 @@
 		)
 		(uuid "a3600631-699a-404f-9d4f-5f5b477ed6ff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 166.131 87.63 0)
+			(at 180.101 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7596,7 +6750,7 @@
 	)
 	(global_label "SPADE"
 		(shape input)
-		(at 125.73 90.17 180)
+		(at 139.7 86.36 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7606,7 +6760,7 @@
 		)
 		(uuid "aa2af162-5a33-4037-8ab7-21119c0e9ec5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 116.8371 90.17 0)
+			(at 130.8071 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7620,17 +6774,17 @@
 	)
 	(global_label "VCC_LiPo"
 		(shape input)
-		(at 276.86 45.72 0)
+		(at 212.09 66.04 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "b0076dab-a502-45ed-83bc-0b4242d880d4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 288.4139 45.72 0)
+			(at 200.4567 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7638,13 +6792,13 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
 	(global_label "CHIP_PU"
 		(shape input)
-		(at 252.73 35.56 0)
+		(at 266.7 31.75 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7654,7 +6808,7 @@
 		)
 		(uuid "c12e9cea-be6c-4eb8-92d4-66b7d5d8fc47")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 263.6792 35.56 0)
+			(at 277.6492 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7668,7 +6822,7 @@
 	)
 	(global_label "TEMP_SENS"
 		(shape input)
-		(at 125.73 59.69 180)
+		(at 139.7 55.88 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7678,7 +6832,7 @@
 		)
 		(uuid "c40bc582-b8b1-4e09-9c72-664a9ed86f80")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.1201 59.69 0)
+			(at 126.0901 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7692,7 +6846,7 @@
 	)
 	(global_label "D-"
 		(shape input)
-		(at 91.44 41.91 0)
+		(at 105.41 38.1 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7702,7 +6856,7 @@
 		)
 		(uuid "c4e6db72-8850-4c5a-8cbd-6e0a7f880c1c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 97.1882 41.91 0)
+			(at 111.1582 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7716,7 +6870,7 @@
 	)
 	(global_label "VCC_LiPo"
 		(shape input)
-		(at 81.28 86.36 90)
+		(at 95.25 82.55 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7726,7 +6880,7 @@
 		)
 		(uuid "c838f9ab-5f7b-4b4e-ae2e-8ef3a217c9bc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 81.28 74.8061 90)
+			(at 95.25 70.9961 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7740,7 +6894,7 @@
 	)
 	(global_label "DIAMOND"
 		(shape input)
-		(at 158.75 49.53 0)
+		(at 172.72 45.72 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7750,7 +6904,7 @@
 		)
 		(uuid "c8f2ed9f-2fe7-438e-83a8-71daf0cee4da")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 170.0016 49.53 0)
+			(at 183.9716 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7764,7 +6918,7 @@
 	)
 	(global_label "TEMP_SENS"
 		(shape input)
-		(at 22.86 101.6 180)
+		(at 36.83 97.79 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7774,7 +6928,7 @@
 		)
 		(uuid "cfbbfa09-e6e9-40e7-81b0-1007b1cfe18a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 9.2501 101.6 0)
+			(at 23.2201 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7788,7 +6942,7 @@
 	)
 	(global_label "ESP_3V3"
 		(shape input)
-		(at 114.3 25.4 0)
+		(at 128.27 21.59 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7798,7 +6952,7 @@
 		)
 		(uuid "dbb068a8-d436-4677-9b27-2af4c9f7b725")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 125.3095 25.4 0)
+			(at 139.2795 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7812,7 +6966,7 @@
 	)
 	(global_label "VCC_LiPo"
 		(shape input)
-		(at 199.39 68.58 0)
+		(at 128.27 115.57 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7822,7 +6976,7 @@
 		)
 		(uuid "dc5827fe-d9d2-4553-a9ad-03ab34465800")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 210.9439 68.58 0)
+			(at 139.8239 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7836,7 +6990,7 @@
 	)
 	(global_label "DELTA"
 		(shape input)
-		(at 125.73 85.09 180)
+		(at 139.7 81.28 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7846,7 +7000,7 @@
 		)
 		(uuid "deee6edd-dcb2-4c78-88d3-7213dbaefcef")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 117.3209 85.09 0)
+			(at 131.2909 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7860,7 +7014,7 @@
 	)
 	(global_label "GPIO0"
 		(shape input)
-		(at 210.82 35.56 0)
+		(at 224.79 31.75 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7870,7 +7024,7 @@
 		)
 		(uuid "df9c1817-a446-412d-a1c0-861f602a3b47")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 219.4106 35.56 0)
+			(at 233.3806 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7884,7 +7038,7 @@
 	)
 	(global_label "HALF"
 		(shape input)
-		(at 158.75 64.77 0)
+		(at 172.72 60.96 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7894,7 +7048,7 @@
 		)
 		(uuid "e9aa0819-50f7-4943-85d2-db1a0d546443")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 166.1916 64.77 0)
+			(at 180.1616 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7908,7 +7062,7 @@
 	)
 	(global_label "CLUB"
 		(shape input)
-		(at 158.75 59.69 0)
+		(at 172.72 55.88 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7918,7 +7072,7 @@
 		)
 		(uuid "f163145a-081d-457b-8962-77e1a7926df9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 166.5544 59.69 0)
+			(at 180.5244 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7932,7 +7086,7 @@
 	)
 	(global_label "GPIO0"
 		(shape input)
-		(at 125.73 49.53 180)
+		(at 139.7 45.72 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7942,7 +7096,7 @@
 		)
 		(uuid "f5c9f9ce-eb01-4f52-8ecc-7bdbd04adb1d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 117.1394 49.53 0)
+			(at 131.1094 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7956,7 +7110,7 @@
 	)
 	(global_label "I2C_SCL"
 		(shape input)
-		(at 125.73 54.61 180)
+		(at 139.7 50.8 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7966,7 +7120,7 @@
 		)
 		(uuid "fdf77508-a894-49c4-8c51-1fb023e70087")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 115.2647 54.61 0)
+			(at 129.2347 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7980,7 +7134,7 @@
 	)
 	(global_label "CHIP_PU"
 		(shape input)
-		(at 111.76 39.37 180)
+		(at 125.73 35.56 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7990,7 +7144,7 @@
 		)
 		(uuid "ff62444c-0fb8-4816-a3c2-c2d8029b4a2d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 100.8108 39.37 0)
+			(at 114.7808 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8004,7 +7158,7 @@
 	)
 	(global_label "S_in"
 		(shape input)
-		(at 87.63 86.36 90)
+		(at 101.6 82.55 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8014,7 +7168,7 @@
 		)
 		(uuid "ff671b94-ac6e-4996-82d9-d5bc781cf44b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 87.63 79.5233 90)
+			(at 101.6 75.7133 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8028,7 +7182,7 @@
 	)
 	(global_label "VCC_LiPo"
 		(shape input)
-		(at 114.3 63.5 180)
+		(at 128.27 59.69 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8038,7 +7192,7 @@
 		)
 		(uuid "ff98b828-3995-485b-b371-503b03acdfc4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 102.7461 63.5 0)
+			(at 116.7161 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8051,8 +7205,90 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Wuerth_450301014042")
+		(at 217.17 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "016d1ac5-fd6d-4b5a-8987-eb15fe75f9c6")
+		(property "Reference" "SW1"
+			(at 217.17 58.166 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Wuerth_450301014042"
+			(at 217.17 60.706 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm"
+			(at 217.17 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/450301014042.pdf"
+			(at 217.17 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Switch slide, single pole double throw"
+			(at 217.17 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "ffdc985d-8ba2-4e33-b936-aeaeaf642bad")
+		)
+		(pin "2"
+			(uuid "2104ace6-e4fe-4a22-a604-2b9b629855ae")
+		)
+		(pin "1"
+			(uuid "aadceb44-ac38-4c37-b70b-d187b0ba8419")
+		)
+		(instances
+			(project "micro_mouse"
+				(path "/82341839-1f3e-4f69-aeb8-98906ae0d68b"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
-		(at 161.29 39.37 0)
+		(at 175.26 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8062,7 +7298,7 @@
 		(dnp no)
 		(uuid "0201d0cd-365d-4ded-b674-1760499aae04")
 		(property "Reference" "C3"
-			(at 163.83 38.1 0)
+			(at 177.8 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8073,7 +7309,7 @@
 			)
 		)
 		(property "Value" "0u1F/50V"
-			(at 161.29 41.91 0)
+			(at 175.26 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8084,7 +7320,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
-			(at 162.2552 43.18 0)
+			(at 176.2252 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8095,7 +7331,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 39.37 0)
+			(at 175.26 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8106,7 +7342,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 161.29 39.37 0)
+			(at 175.26 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8132,7 +7368,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 264.16 76.2 0)
+		(at 193.04 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8142,7 +7378,7 @@
 		(dnp no)
 		(uuid "02a134cb-d18d-45a9-b9f7-f890c4ba4587")
 		(property "Reference" "C9"
-			(at 257.81 76.2 0)
+			(at 186.69 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8153,7 +7389,7 @@
 			)
 		)
 		(property "Value" "10uF/16V"
-			(at 252.73 78.74 0)
+			(at 181.61 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8164,7 +7400,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 265.1252 80.01 0)
+			(at 194.0052 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8175,7 +7411,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 264.16 76.2 0)
+			(at 193.04 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8186,7 +7422,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 264.16 76.2 0)
+			(at 193.04 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8211,8 +7447,174 @@
 		)
 	)
 	(symbol
+		(lib_id "TPS79533DCQR:TPS79533DCQR")
+		(at 166.37 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "04996765-9cf3-435b-a9eb-de648f1262e2")
+		(property "Reference" "U1"
+			(at 166.37 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS79533DCQR"
+			(at 166.37 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TPS79533DCQR:SOT127P706X180-6N"
+			(at 166.37 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "500-mA, low-dropout voltage regulator with enable"
+			(at 166.37 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DigiKey_Part_Number" "296-13810-1-ND"
+			(at 166.37 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/TPS79533DCQR/Texas+Instruments/view-part/?ref=snap"
+			(at 166.37 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Texas Instruments"
+			(at 166.37 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "SOT-223-6 Texas Instruments"
+			(at 166.37 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/TPS79533DCQR/Texas+Instruments/view-part/?ref=eda"
+			(at 166.37 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "TPS79533DCQR"
+			(at 166.37 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "4"
+			(uuid "294b4682-0791-434b-bfe2-6648fbfc84b8")
+		)
+		(pin "2"
+			(uuid "6e92431a-44c1-4b75-852a-b2b04ede0177")
+		)
+		(pin "6"
+			(uuid "80d1e95e-9ff9-473b-8a9b-edbaaf4883ca")
+		)
+		(pin "1"
+			(uuid "a61a3e8c-bec6-444f-b3af-bef527d6f4ec")
+		)
+		(pin "5"
+			(uuid "23dd1270-487f-4825-974b-559aecae9dbc")
+		)
+		(pin "3"
+			(uuid "4b2dde20-2cd2-4a8c-b4a6-dd886cdaebae")
+		)
+		(instances
+			(project "micro_mouse"
+				(path "/82341839-1f3e-4f69-aeb8-98906ae0d68b"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
-		(at 62.23 55.88 0)
+		(at 76.2 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8222,7 +7624,7 @@
 		(dnp no)
 		(uuid "08b28102-1014-4c16-8b92-b85a5900356d")
 		(property "Reference" "R2"
-			(at 63.5 54.61 0)
+			(at 77.47 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8233,7 +7635,7 @@
 			)
 		)
 		(property "Value" "5k1"
-			(at 63.5 57.15 0)
+			(at 77.47 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8244,7 +7646,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 60.452 55.88 90)
+			(at 74.422 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8255,7 +7657,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 55.88 0)
+			(at 76.2 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8266,7 +7668,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 62.23 55.88 0)
+			(at 76.2 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8291,277 +7693,8 @@
 		)
 	)
 	(symbol
-		(lib_id "MyParts:ESP32-S3-WROOM-1-N16R2")
-		(at 142.24 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "16749eef-b004-478f-bc02-7c2537b6e3a0")
-		(property "Reference" "U1"
-			(at 142.24 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ESP32-S3-WROOM-1-N16R2"
-			(at 142.24 29.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "MyParts:XCVR_ESP32-S3-WROOM-1-N16R2"
-			(at 142.24 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" ""
-			(at 142.24 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 142.24 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTREV" "v1.0"
-			(at 142.24 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Espressif"
-			(at 142.24 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "3.25mm"
-			(at 142.24 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
-			(at 142.24 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "1"
-			(uuid "9254a443-6216-4fec-9fd0-fd28565f92a8")
-		)
-		(pin "10"
-			(uuid "bb1c9c48-3874-47ee-88fe-cd1eba71ffc8")
-		)
-		(pin "11"
-			(uuid "edd8092d-c0f8-4f82-865f-074ad08e3b9c")
-		)
-		(pin "12"
-			(uuid "4acabd6c-d168-4f11-835b-0834d1904016")
-		)
-		(pin "13"
-			(uuid "b1b4e153-3464-4505-a230-5df243b6ce59")
-		)
-		(pin "14"
-			(uuid "3ed6725a-5e8b-4e3e-a135-4e8551c791bf")
-		)
-		(pin "15"
-			(uuid "7f28abb8-186d-4d0c-ae0f-d4c235b7816b")
-		)
-		(pin "16"
-			(uuid "e50b9055-b20d-4a6c-bec7-a0b7908cd224")
-		)
-		(pin "17"
-			(uuid "4661e5f1-1971-44fc-b146-0b1a88baf7d4")
-		)
-		(pin "18"
-			(uuid "b526443c-dc5d-408e-bb61-d5330d67a14c")
-		)
-		(pin "19"
-			(uuid "fe1c3318-fa90-464f-8d8a-f772afbbf6a0")
-		)
-		(pin "2"
-			(uuid "922d5320-b28c-46cb-9f95-8b3effc6d08e")
-		)
-		(pin "20"
-			(uuid "47be0627-6a3f-41a3-8eca-aec2c07509cc")
-		)
-		(pin "21"
-			(uuid "79191913-5c9d-44be-87c1-1c55f89d0794")
-		)
-		(pin "22"
-			(uuid "b4ec4b48-98da-41b9-9184-a3f26ce4d242")
-		)
-		(pin "23"
-			(uuid "7efd3dde-a24f-4539-a862-819c46ddd9e8")
-		)
-		(pin "24"
-			(uuid "0c8bdd3a-8f78-4ab6-81b1-86374a014ed7")
-		)
-		(pin "25"
-			(uuid "36b8a37d-c729-4cf8-a30b-539449c294c0")
-		)
-		(pin "26"
-			(uuid "63ab6458-7ed7-4545-a357-92326894c874")
-		)
-		(pin "27"
-			(uuid "45f1ce52-6359-45ae-9a43-778b045e4781")
-		)
-		(pin "28"
-			(uuid "d7fef463-036f-4dae-af45-ad0767d67ae1")
-		)
-		(pin "29"
-			(uuid "8d9ea07c-1c28-4376-9d99-5933ba2ded7a")
-		)
-		(pin "3"
-			(uuid "ea5fa676-bd7c-48b9-8874-57cb3f5eb1d1")
-		)
-		(pin "30"
-			(uuid "1939cfac-9c85-4f5e-87db-0911cdaae3c6")
-		)
-		(pin "31"
-			(uuid "51b39a14-06d6-46b7-ac5a-a579c50cd9cc")
-		)
-		(pin "32"
-			(uuid "4f896f6f-bd6b-4125-8be4-c13a01b22cec")
-		)
-		(pin "33"
-			(uuid "1158c308-af67-42c0-a84c-3c4a27822739")
-		)
-		(pin "34"
-			(uuid "28845551-2c3e-4c91-b6b4-e48b1577127c")
-		)
-		(pin "35"
-			(uuid "30d099cd-9cad-40ca-bbc6-b73e3adf5f4c")
-		)
-		(pin "36"
-			(uuid "f570b971-1dfc-450d-bdd9-5a2169cd6098")
-		)
-		(pin "37"
-			(uuid "4e62f794-54ed-422b-85c1-efae262f9d0d")
-		)
-		(pin "38"
-			(uuid "f380da34-79ff-4a30-8409-8fac70917670")
-		)
-		(pin "39"
-			(uuid "871756af-a2be-4854-9d13-bea9eac544ed")
-		)
-		(pin "4"
-			(uuid "c5bf3b58-5647-4deb-8ee9-15d3a27169bc")
-		)
-		(pin "40"
-			(uuid "5955a7a2-c985-47bc-bed2-2ea92fd0cdea")
-		)
-		(pin "41_1"
-			(uuid "e325c2f8-9642-449e-897b-0d3ce91ee0de")
-		)
-		(pin "41_2"
-			(uuid "7d556f6d-b087-4bc5-932e-11d0f14f57a6")
-		)
-		(pin "41_3"
-			(uuid "1c66d9b1-cd10-4b3e-b722-b7e485697794")
-		)
-		(pin "41_4"
-			(uuid "9982e609-a6f3-455a-abb7-4429e616ddb9")
-		)
-		(pin "41_5"
-			(uuid "d12f99e0-19c6-46af-afb4-2293ead88a92")
-		)
-		(pin "41_6"
-			(uuid "cff2eca1-af64-4d4d-812b-a9bd513dfbc3")
-		)
-		(pin "41_7"
-			(uuid "46dd849a-d4e1-42df-8fc4-ebe1354e5e8c")
-		)
-		(pin "41_8"
-			(uuid "5cfc219d-6c07-4dfb-a7d4-75bab69d1984")
-		)
-		(pin "41_9"
-			(uuid "fdfea21e-3eff-49f7-8a13-a501b46f509c")
-		)
-		(pin "5"
-			(uuid "61cda2ac-80b2-4e00-9461-fc0320a3a0d0")
-		)
-		(pin "6"
-			(uuid "1376f9b4-1733-4949-8cdd-df38ec100b25")
-		)
-		(pin "7"
-			(uuid "c8fddb84-fd24-4613-9a1c-e3ab69268e77")
-		)
-		(pin "8"
-			(uuid "2f2b4312-b8a6-4598-8015-b7c4008c4ded")
-		)
-		(pin "9"
-			(uuid "112c5fc3-c69e-4178-801d-d32217eaddae")
-		)
-		(instances
-			(project "micro_mouse"
-				(path "/82341839-1f3e-4f69-aeb8-98906ae0d68b"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
-		(at 116.84 68.58 180)
+		(at 130.81 64.77 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8571,7 +7704,7 @@
 		(dnp no)
 		(uuid "17778ae9-370d-4ec6-a2d7-e85338984e99")
 		(property "Reference" "R9"
-			(at 114.3 68.58 90)
+			(at 128.27 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8581,7 +7714,7 @@
 			)
 		)
 		(property "Value" "2k"
-			(at 116.84 68.58 90)
+			(at 130.81 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8591,7 +7724,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 118.618 68.58 90)
+			(at 132.588 64.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8602,7 +7735,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 68.58 0)
+			(at 130.81 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8613,7 +7746,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 116.84 68.58 0)
+			(at 130.81 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8639,7 +7772,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 264.16 82.55 0)
+		(at 193.04 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8649,7 +7782,7 @@
 		(dnp no)
 		(uuid "1c442be3-78d7-44ee-b4bc-337b6a8e275f")
 		(property "Reference" "#PWR011"
-			(at 264.16 88.9 0)
+			(at 193.04 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8660,7 +7793,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 264.16 86.36 0)
+			(at 193.04 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8670,7 +7803,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 264.16 82.55 0)
+			(at 193.04 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8681,7 +7814,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 264.16 82.55 0)
+			(at 193.04 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8692,7 +7825,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 264.16 82.55 0)
+			(at 193.04 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8715,7 +7848,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 162.56 90.17 270)
+		(at 176.53 86.36 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8725,7 +7858,7 @@
 		(dnp no)
 		(uuid "1d5c4faf-373c-4349-8967-14031cac9503")
 		(property "Reference" "R8"
-			(at 166.37 91.44 90)
+			(at 180.34 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8735,7 +7868,7 @@
 			)
 		)
 		(property "Value" "165"
-			(at 162.56 90.17 90)
+			(at 176.53 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8745,7 +7878,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 162.56 88.392 90)
+			(at 176.53 84.582 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8756,7 +7889,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 90.17 0)
+			(at 176.53 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8767,7 +7900,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 162.56 90.17 0)
+			(at 176.53 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8793,7 +7926,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 93.98 87.63 180)
+		(at 107.95 83.82 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8803,7 +7936,7 @@
 		(dnp no)
 		(uuid "1dfee701-0dbc-40bf-b430-899e9c2a07ff")
 		(property "Reference" "J2"
-			(at 93.345 83.82 0)
+			(at 107.315 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8813,7 +7946,7 @@
 			)
 		)
 		(property "Value" "LiPo+"
-			(at 95.25 86.36 0)
+			(at 109.22 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8823,7 +7956,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 93.98 87.63 0)
+			(at 107.95 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8834,7 +7967,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 87.63 0)
+			(at 107.95 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8845,7 +7978,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 93.98 87.63 0)
+			(at 107.95 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8868,7 +8001,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 77.47 82.55 180)
+		(at 91.44 78.74 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8878,7 +8011,7 @@
 		(dnp no)
 		(uuid "1ef35e43-0f5b-4741-acec-ee8829f1277f")
 		(property "Reference" "R5"
-			(at 74.93 81.28 0)
+			(at 88.9 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8888,7 +8021,7 @@
 			)
 		)
 		(property "Value" "385"
-			(at 73.66 83.82 0)
+			(at 87.63 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8898,7 +8031,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 79.248 82.55 90)
+			(at 93.218 78.74 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8909,7 +8042,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 82.55 0)
+			(at 91.44 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8920,7 +8053,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 77.47 82.55 0)
+			(at 91.44 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8946,7 +8079,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 270.51 76.2 0)
+		(at 199.39 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8956,7 +8089,7 @@
 		(dnp no)
 		(uuid "2148ac75-8652-4b62-be52-401b4d92d909")
 		(property "Reference" "C10"
-			(at 273.05 74.93 0)
+			(at 201.93 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8967,7 +8100,7 @@
 			)
 		)
 		(property "Value" "0u1F/50V"
-			(at 270.51 78.74 0)
+			(at 199.39 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8978,7 +8111,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
-			(at 271.4752 80.01 0)
+			(at 200.3552 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8989,7 +8122,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 270.51 76.2 0)
+			(at 199.39 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9000,7 +8133,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 270.51 76.2 0)
+			(at 199.39 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9026,7 +8159,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 256.54 90.17 0)
+		(at 185.42 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9036,7 +8169,7 @@
 		(dnp no)
 		(uuid "23964ea8-e9fe-4405-abb0-2dffd6d276b8")
 		(property "Reference" "#PWR010"
-			(at 256.54 96.52 0)
+			(at 185.42 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9047,7 +8180,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 256.54 93.98 0)
+			(at 185.42 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9057,7 +8190,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 256.54 90.17 0)
+			(at 185.42 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9068,7 +8201,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 90.17 0)
+			(at 185.42 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9079,7 +8212,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 256.54 90.17 0)
+			(at 185.42 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9102,7 +8235,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 113.03 86.36 0)
+		(at 127 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9112,7 +8245,7 @@
 		(dnp no)
 		(uuid "28db6ee1-1bc5-4a41-b9e7-d0e5885d9f19")
 		(property "Reference" "#PWR023"
-			(at 113.03 92.71 0)
+			(at 127 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9123,7 +8256,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 113.03 90.17 0)
+			(at 127 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9133,7 +8266,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.03 86.36 0)
+			(at 127 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9144,7 +8277,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 86.36 0)
+			(at 127 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9155,7 +8288,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 113.03 86.36 0)
+			(at 127 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9178,7 +8311,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 25.4 90.17 90)
+		(at 39.37 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9188,7 +8321,7 @@
 		(dnp no)
 		(uuid "2faac23d-fcaf-43fd-a21c-408621fce0c0")
 		(property "Reference" "R7"
-			(at 21.59 88.9 90)
+			(at 35.56 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9198,7 +8331,7 @@
 			)
 		)
 		(property "Value" "2k"
-			(at 25.4 90.17 90)
+			(at 39.37 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9208,7 +8341,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 25.4 91.948 90)
+			(at 39.37 88.138 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9219,7 +8352,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 90.17 0)
+			(at 39.37 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9230,7 +8363,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 25.4 90.17 0)
+			(at 39.37 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9256,7 +8389,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 248.92 40.64 0)
+		(at 262.89 36.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9266,7 +8399,7 @@
 		(dnp no)
 		(uuid "31f40550-0fee-472d-b0ec-5bada183b535")
 		(property "Reference" "C8"
-			(at 251.46 39.37 0)
+			(at 265.43 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9277,7 +8410,7 @@
 			)
 		)
 		(property "Value" "0u1F/50V"
-			(at 248.92 43.18 0)
+			(at 262.89 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9288,7 +8421,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
-			(at 249.8852 44.45 0)
+			(at 263.8552 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9299,7 +8432,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 248.92 40.64 0)
+			(at 262.89 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9310,7 +8443,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 248.92 40.64 0)
+			(at 262.89 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9336,7 +8469,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 248.92 46.99 0)
+		(at 262.89 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9346,7 +8479,7 @@
 		(dnp no)
 		(uuid "3226032d-68ce-4d70-af91-3a69b9f4bed6")
 		(property "Reference" "#PWR09"
-			(at 248.92 53.34 0)
+			(at 262.89 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9357,7 +8490,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 248.92 50.8 0)
+			(at 262.89 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9367,7 +8500,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 248.92 46.99 0)
+			(at 262.89 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9378,7 +8511,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 248.92 46.99 0)
+			(at 262.89 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9389,7 +8522,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 248.92 46.99 0)
+			(at 262.89 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9412,7 +8545,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 104.14 49.53 0)
+		(at 118.11 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9422,7 +8555,7 @@
 		(dnp no)
 		(uuid "41513574-e760-43f1-8bb0-cf8b0e6ace76")
 		(property "Reference" "#PWR04"
-			(at 104.14 55.88 0)
+			(at 118.11 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9433,7 +8566,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 102.87 53.34 0)
+			(at 116.84 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9443,7 +8576,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 49.53 0)
+			(at 118.11 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9454,7 +8587,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 49.53 0)
+			(at 118.11 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9465,7 +8598,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 104.14 49.53 0)
+			(at 118.11 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9488,7 +8621,7 @@
 	)
 	(symbol
 		(lib_id "MyParts:LESD5D5.0CT1G")
-		(at 77.47 53.34 90)
+		(at 91.44 49.53 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9498,7 +8631,7 @@
 		(dnp no)
 		(uuid "46600d71-af69-4e83-a6df-1ac0dff33f7e")
 		(property "Reference" "D4"
-			(at 73.66 50.8 90)
+			(at 87.63 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9509,7 +8642,7 @@
 			)
 		)
 		(property "Value" "LESD5D5.0CT1G"
-			(at 78.74 45.72 0)
+			(at 92.71 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9520,8 +8653,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "MyParts:TVS_LESD5D5.0CT1G"
-			(at 77.47 53.34 0)
+		(property "Footprint" "LESD5D5.0CT1G:TVS_LESD5D5.0CT1G"
+			(at 91.44 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9533,7 +8666,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 53.34 0)
+			(at 91.44 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9544,7 +8677,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 77.47 53.34 0)
+			(at 91.44 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9554,7 +8687,7 @@
 			)
 		)
 		(property "PARTREV" "O"
-			(at 77.47 53.34 0)
+			(at 91.44 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9566,7 +8699,7 @@
 			)
 		)
 		(property "MANUFACTURER" "LRC"
-			(at 77.47 53.34 0)
+			(at 91.44 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9578,7 +8711,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "0.7 mm"
-			(at 77.47 53.34 0)
+			(at 91.44 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9590,7 +8723,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 77.47 53.34 0)
+			(at 91.44 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9618,7 +8751,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 83.82 62.23 0)
+		(at 97.79 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9628,7 +8761,7 @@
 		(dnp no)
 		(uuid "4a30e69e-0797-4ec1-99a0-98992691c8f1")
 		(property "Reference" "#PWR02"
-			(at 83.82 68.58 0)
+			(at 97.79 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9639,7 +8772,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 83.82 66.04 0)
+			(at 97.79 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9649,7 +8782,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 62.23 0)
+			(at 97.79 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9660,7 +8793,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 62.23 0)
+			(at 97.79 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9671,7 +8804,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 62.23 0)
+			(at 97.79 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9694,7 +8827,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 198.12 85.09 0)
+		(at 127 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9704,7 +8837,7 @@
 		(dnp no)
 		(uuid "4d72324c-dca3-4c27-8c40-64b8fe5a1ef6")
 		(property "Reference" "#PWR07"
-			(at 198.12 91.44 0)
+			(at 127 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9715,7 +8848,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 198.12 88.9 0)
+			(at 127 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9725,7 +8858,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 198.12 85.09 0)
+			(at 127 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9736,7 +8869,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 85.09 0)
+			(at 127 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9747,7 +8880,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 198.12 85.09 0)
+			(at 127 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9770,7 +8903,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 15.24 93.98 0)
+		(at 29.21 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9780,7 +8913,7 @@
 		(dnp no)
 		(uuid "4e87533f-cc62-4793-a45a-a73b392ce486")
 		(property "Reference" "#PWR013"
-			(at 15.24 100.33 0)
+			(at 29.21 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9791,7 +8924,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 15.24 97.79 0)
+			(at 29.21 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9801,7 +8934,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 15.24 93.98 0)
+			(at 29.21 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9812,7 +8945,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 15.24 93.98 0)
+			(at 29.21 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9823,7 +8956,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 15.24 93.98 0)
+			(at 29.21 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9845,8 +8978,8 @@
 		)
 	)
 	(symbol
-		(lib_id "MyParts:TYPE-C-31-M-12")
-		(at 33.02 44.45 0)
+		(lib_id "TYPE-C-31-M-12:TYPE-C-31-M-12")
+		(at 46.99 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9855,9 +8988,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "51c287ef-e376-498c-a23e-78863b0cedcf")
+		(uuid "51609179-26f4-4dab-8802-c27645a299ef")
 		(property "Reference" "J1"
-			(at 33.02 26.67 0)
+			(at 46.99 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9867,7 +9000,7 @@
 			)
 		)
 		(property "Value" "TYPE-C-31-M-12"
-			(at 33.02 29.21 0)
+			(at 46.99 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9876,8 +9009,8 @@
 				)
 			)
 		)
-		(property "Footprint" "MyParts:HRO_TYPE-C-31-M-12"
-			(at 33.02 44.45 0)
+		(property "Footprint" "TYPE-C-31-M-12:HRO_TYPE-C-31-M-12"
+			(at 46.99 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9889,7 +9022,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 44.45 0)
+			(at 46.99 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9899,18 +9032,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 33.02 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTREV" "2020.12.08"
-			(at 33.02 44.45 0)
+		(property "Description" "USB Connectors 24 Receptacle 1 8.94*7.3mm RoHS"
+			(at 46.99 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9921,20 +9044,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "HRO Electronics Co., Ltd."
-			(at 33.02 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SNAPEDA_PN" "TYPE-C-31-M-12"
-			(at 33.02 44.45 0)
+		(property "MF" "HRO Electronics Co., Ltd."
+			(at 46.99 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9946,7 +9057,43 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "3.26 mm"
-			(at 33.02 44.45 0)
+			(at 46.99 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "Package"
+			(at 46.99 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 46.99 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/TYPE-C-31-M-12/HRO+Electronics+Co.%252C+Ltd./view-part/?ref=eda"
+			(at 46.99 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9958,7 +9105,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 33.02 44.45 0)
+			(at 46.99 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9969,53 +9116,125 @@
 				(justify bottom)
 			)
 		)
-		(pin "A1_B12"
-			(uuid "ff349b61-cd30-4b70-8069-d1c61d732de6")
+		(property "PARTREV" "2020.12.08"
+			(at 46.99 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
-		(pin "A4_B9"
-			(uuid "210ca3fd-4286-4597-bb93-ae761641d63f")
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/TYPE-C-31-M-12/HRO+Electronics+Co.%252C+Ltd./view-part/?ref=snap"
+			(at 46.99 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
-		(pin "A5"
-			(uuid "fe85da3c-dc63-4261-bf2d-1d8ec97183d8")
+		(property "MP" "TYPE-C-31-M-12"
+			(at 46.99 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
-		(pin "A6"
-			(uuid "4e90d558-a150-411e-b389-e0a0d8785ed3")
+		(property "SNAPEDA_PN" "TYPE-C-31-M-12"
+			(at 46.99 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
-		(pin "A7"
-			(uuid "46d3b652-9a5e-408f-bb6f-22ee7f27d20e")
+		(property "Availability" "In Stock"
+			(at 46.99 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
-		(pin "A8"
-			(uuid "fa228dbb-f7e5-44b3-9077-906786f8a2e4")
-		)
-		(pin "B1_A12"
-			(uuid "afb953c6-841a-4535-b591-ee2cb8fb1ff9")
-		)
-		(pin "B4_A9"
-			(uuid "249917b7-6749-470f-a55e-921f68a57f1e")
-		)
-		(pin "B5"
-			(uuid "b9903205-b958-4e3b-bf48-c55bd579d0fb")
-		)
-		(pin "B6"
-			(uuid "2133eae7-68db-4da1-a889-49bf78fda0c3")
-		)
-		(pin "B7"
-			(uuid "9ace4211-017c-4c00-bc10-764aab895d66")
-		)
-		(pin "B8"
-			(uuid "b1eb97b2-b2fe-4660-bb04-95704ec31ac3")
-		)
-		(pin "S1"
-			(uuid "dc2f91e5-2ae5-41b4-9453-38dbbff1b11b")
+		(property "MANUFACTURER" "HRO Electronics Co., Ltd."
+			(at 46.99 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
 		(pin "S2"
-			(uuid "5e6545a2-ff3e-4352-b9a9-86b2003494b9")
+			(uuid "973f7642-cd4c-44ba-86af-c5d81e5983de")
 		)
-		(pin "S3"
-			(uuid "caa80ebc-e07d-44e1-af77-b8201191b524")
+		(pin "A5"
+			(uuid "898bceff-d4b3-444a-b0cd-ce86e5bed7c6")
+		)
+		(pin "A1_B12"
+			(uuid "8090c695-8384-47cc-bc68-76cd38de4412")
 		)
 		(pin "S4"
-			(uuid "4bbbca45-48b7-4ac1-9184-8e8cd72a9df1")
+			(uuid "7ba4afda-1b73-4944-adb5-68f2a48141bd")
+		)
+		(pin "B6"
+			(uuid "541909c1-412c-4d2b-8df3-c1905c638c7e")
+		)
+		(pin "S3"
+			(uuid "010b99ed-8703-4125-8c04-49136f2544d9")
+		)
+		(pin "A8"
+			(uuid "9cb8b1fa-5b57-4dab-b6a7-9a926c843dc9")
+		)
+		(pin "B1_A12"
+			(uuid "1c8500ca-4928-4b51-a314-b79026800cba")
+		)
+		(pin "B7"
+			(uuid "c8a96fc5-fdb9-4af2-a33b-1c9bd88160b4")
+		)
+		(pin "B4_A9"
+			(uuid "d97dff61-c5bf-4860-9a21-69089aed1e15")
+		)
+		(pin "B8"
+			(uuid "00c9019c-65f9-4c3e-a922-38b756803b6b")
+		)
+		(pin "A6"
+			(uuid "cf1d2e9e-742d-4c14-ab5e-07b8c7ac832b")
+		)
+		(pin "A4_B9"
+			(uuid "2ce36225-1f82-465b-a1e7-87b569716717")
+		)
+		(pin "B5"
+			(uuid "6f7fb516-6970-4304-b545-ec3b5bbb5e45")
+		)
+		(pin "A7"
+			(uuid "5263ad8a-ad91-4e15-999b-b7c24328ac91")
+		)
+		(pin "S1"
+			(uuid "a097a6f0-38b8-4c39-899f-061b87cf7c30")
 		)
 		(instances
 			(project "micro_mouse"
@@ -10028,7 +9247,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 113.03 81.28 180)
+		(at 127 77.47 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10038,7 +9257,7 @@
 		(dnp no)
 		(uuid "5440f4b1-043d-481e-bf93-a918830b727f")
 		(property "Reference" "R10"
-			(at 110.49 81.28 90)
+			(at 124.46 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10048,7 +9267,7 @@
 			)
 		)
 		(property "Value" "5k"
-			(at 113.03 81.28 90)
+			(at 127 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10058,7 +9277,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 114.808 81.28 90)
+			(at 128.778 77.47 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10069,7 +9288,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 81.28 0)
+			(at 127 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10080,7 +9299,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 113.03 81.28 0)
+			(at 127 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10106,7 +9325,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 72.39 77.47 0)
+		(at 86.36 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10116,7 +9335,7 @@
 		(dnp no)
 		(uuid "5c3e2404-f736-41c8-b84e-f80c683cf2c7")
 		(property "Reference" "D7"
-			(at 68.58 76.2 0)
+			(at 82.55 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10126,7 +9345,7 @@
 			)
 		)
 		(property "Value" "CHG_LED"
-			(at 74.93 74.93 0)
+			(at 88.9 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10136,7 +9355,7 @@
 			)
 		)
 		(property "Footprint" "LED_THT:LED_D3.0mm"
-			(at 72.39 77.47 0)
+			(at 86.36 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10147,7 +9366,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 77.47 0)
+			(at 86.36 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10158,7 +9377,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 72.39 77.47 0)
+			(at 86.36 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10184,7 +9403,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 78.74 91.44 180)
+		(at 92.71 87.63 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10194,7 +9413,7 @@
 		(dnp no)
 		(uuid "5d2395ef-fdd9-4234-b230-ca0bc460cabf")
 		(property "Reference" "C12"
-			(at 74.93 93.98 0)
+			(at 88.9 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10205,7 +9424,7 @@
 			)
 		)
 		(property "Value" "1uF/16V"
-			(at 76.2 96.52 0)
+			(at 90.17 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10216,7 +9435,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 77.7748 87.63 0)
+			(at 91.7448 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10227,7 +9446,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 91.44 0)
+			(at 92.71 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10238,7 +9457,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 78.74 91.44 0)
+			(at 92.71 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10264,7 +9483,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 78.74 96.52 0)
+		(at 92.71 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10274,7 +9493,7 @@
 		(dnp no)
 		(uuid "5f90b220-a713-4b8f-8d16-60349d6756fe")
 		(property "Reference" "#PWR014"
-			(at 78.74 102.87 0)
+			(at 92.71 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10285,7 +9504,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 78.74 100.33 0)
+			(at 92.71 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10295,7 +9514,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 96.52 0)
+			(at 92.71 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10306,7 +9525,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 96.52 0)
+			(at 92.71 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10317,7 +9536,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 78.74 96.52 0)
+			(at 92.71 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10340,7 +9559,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 31.75 104.14 180)
+		(at 107.95 85.09 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10350,7 +9569,7 @@
 		(dnp no)
 		(uuid "61cdaf33-1ec0-4b40-9d94-ad41648fc2af")
 		(property "Reference" "J3"
-			(at 33.02 104.14 0)
+			(at 109.22 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10360,7 +9579,7 @@
 			)
 		)
 		(property "Value" "LiPo-"
-			(at 33.02 106.68 0)
+			(at 109.22 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10370,7 +9589,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 31.75 104.14 0)
+			(at 107.95 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10381,7 +9600,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 104.14 0)
+			(at 107.95 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10392,7 +9611,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 31.75 104.14 0)
+			(at 107.95 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10415,7 +9634,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 204.47 78.74 0)
+		(at 133.35 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10425,7 +9644,7 @@
 		(dnp no)
 		(uuid "6acffd84-4bcf-4557-ab92-233b566810a9")
 		(property "Reference" "C6"
-			(at 207.01 80.01 0)
+			(at 135.89 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10436,7 +9655,7 @@
 			)
 		)
 		(property "Value" "0u1F/50V"
-			(at 204.47 82.55 0)
+			(at 133.35 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10447,7 +9666,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
-			(at 205.4352 82.55 0)
+			(at 134.3152 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10458,7 +9677,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 204.47 78.74 0)
+			(at 133.35 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10469,7 +9688,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 204.47 78.74 0)
+			(at 133.35 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10495,7 +9714,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 25.4 105.41 0)
+		(at 101.6 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10505,7 +9724,7 @@
 		(dnp no)
 		(uuid "704abcc2-f9f8-4db6-b36a-599b45f7f2f4")
 		(property "Reference" "#PWR022"
-			(at 25.4 111.76 0)
+			(at 101.6 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10516,7 +9735,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 25.4 109.22 0)
+			(at 101.6 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10526,7 +9745,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 25.4 105.41 0)
+			(at 101.6 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10537,7 +9756,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 105.41 0)
+			(at 101.6 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10548,7 +9767,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 25.4 105.41 0)
+			(at 101.6 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10571,7 +9790,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 114.3 31.75 180)
+		(at 128.27 27.94 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10581,7 +9800,7 @@
 		(dnp no)
 		(uuid "708096c9-addf-4eb0-9329-598e795e125d")
 		(property "Reference" "R3"
-			(at 113.03 33.02 0)
+			(at 127 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10592,7 +9811,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 113.03 30.48 0)
+			(at 127 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10603,7 +9822,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 116.078 31.75 90)
+			(at 130.048 27.94 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10614,7 +9833,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 31.75 0)
+			(at 128.27 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10625,7 +9844,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 114.3 31.75 0)
+			(at 128.27 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10651,7 +9870,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 207.01 46.99 0)
+		(at 220.98 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10661,7 +9880,7 @@
 		(dnp no)
 		(uuid "727e5322-8f76-49f2-8711-5014a48a68e6")
 		(property "Reference" "#PWR08"
-			(at 207.01 53.34 0)
+			(at 220.98 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10672,7 +9891,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 207.01 50.8 0)
+			(at 220.98 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10682,7 +9901,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 207.01 46.99 0)
+			(at 220.98 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10693,7 +9912,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 207.01 46.99 0)
+			(at 220.98 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10704,7 +9923,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 207.01 46.99 0)
+			(at 220.98 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10727,7 +9946,7 @@
 	)
 	(symbol
 		(lib_id "MyParts:1N5819HW-7-F")
-		(at 68.58 34.29 0)
+		(at 82.55 30.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10738,7 +9957,7 @@
 		(fields_autoplaced yes)
 		(uuid "7b3240dc-85a8-417a-ac76-12413c2445b0")
 		(property "Reference" "D1"
-			(at 68.58 27.94 0)
+			(at 82.55 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10748,7 +9967,7 @@
 			)
 		)
 		(property "Value" "1N5819HW-7-F"
-			(at 68.58 30.48 0)
+			(at 82.55 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10757,8 +9976,8 @@
 				)
 			)
 		)
-		(property "Footprint" "MyParts:SOD3715X145N"
-			(at 68.58 34.29 0)
+		(property "Footprint" "1N5819HW-7-F:SOD3715X145N"
+			(at 82.55 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10770,7 +9989,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 34.29 0)
+			(at 82.55 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10781,7 +10000,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 68.58 34.29 0)
+			(at 82.55 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10791,7 +10010,7 @@
 			)
 		)
 		(property "PARTREV" "18-2"
-			(at 68.58 34.29 0)
+			(at 82.55 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10803,7 +10022,7 @@
 			)
 		)
 		(property "STANDARD" "IPC-7351B"
-			(at 68.58 34.29 0)
+			(at 82.55 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10815,7 +10034,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Diodes Inc."
-			(at 68.58 34.29 0)
+			(at 82.55 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10843,7 +10062,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 287.02 82.55 0)
+		(at 215.9 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10853,7 +10072,7 @@
 		(dnp no)
 		(uuid "84af98a2-d329-433d-9f4d-36569a6c148a")
 		(property "Reference" "#PWR012"
-			(at 287.02 88.9 0)
+			(at 215.9 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10864,7 +10083,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 287.02 86.36 0)
+			(at 215.9 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10874,7 +10093,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 287.02 82.55 0)
+			(at 215.9 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10885,7 +10104,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 287.02 82.55 0)
+			(at 215.9 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10896,7 +10115,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 287.02 82.55 0)
+			(at 215.9 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10919,7 +10138,7 @@
 	)
 	(symbol
 		(lib_id "RF_Module:ESP32-S3-WROOM-1")
-		(at 139.7 142.24 0)
+		(at 156.21 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10927,10 +10146,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "89e5f702-d15e-46c6-af99-40d8a9850c54")
 		(property "Reference" "U2"
-			(at 141.8433 111.76 0)
+			(at 158.3533 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10941,7 +10159,7 @@
 			)
 		)
 		(property "Value" "ESP32-S3-WROOM-1"
-			(at 141.8433 114.3 0)
+			(at 145.034 28.448 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10952,7 +10170,7 @@
 			)
 		)
 		(property "Footprint" "RF_Module:ESP32-S3-WROOM-1"
-			(at 139.7 139.7 0)
+			(at 156.21 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10963,7 +10181,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
-			(at 139.7 142.24 0)
+			(at 156.21 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10974,7 +10192,7 @@
 			)
 		)
 		(property "Description" "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD"
-			(at 139.7 142.24 0)
+			(at 156.21 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11118,7 +10336,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 83.82 50.8 0)
+		(at 97.79 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11129,7 +10347,7 @@
 		(fields_autoplaced yes)
 		(uuid "8a6986a1-224f-47a4-a33f-82b447502d15")
 		(property "Reference" "C1"
-			(at 87.63 49.53 0)
+			(at 101.6 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11140,7 +10358,7 @@
 			)
 		)
 		(property "Value" "10uF/16V"
-			(at 87.63 52.07 0)
+			(at 101.6 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11151,7 +10369,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 84.7852 54.61 0)
+			(at 98.7552 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11162,7 +10380,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 50.8 0)
+			(at 97.79 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11173,7 +10391,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 50.8 0)
+			(at 97.79 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11199,7 +10417,7 @@
 	)
 	(symbol
 		(lib_id "MyParts:TL3305BF260QG")
-		(at 237.49 33.02 0)
+		(at 251.46 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11210,7 +10428,7 @@
 		(fields_autoplaced yes)
 		(uuid "93df7868-1466-492b-87a3-acc6968a8bd1")
 		(property "Reference" "S2"
-			(at 237.49 25.4 0)
+			(at 251.46 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11220,7 +10438,7 @@
 			)
 		)
 		(property "Value" "TL3305BF260QG/RST"
-			(at 237.49 27.94 0)
+			(at 251.46 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11229,8 +10447,8 @@
 				)
 			)
 		)
-		(property "Footprint" "MyParts:SW_TL3305BF260QG"
-			(at 237.49 33.02 0)
+		(property "Footprint" "TL3305BF260QG:SW_TL3305BF260QG"
+			(at 251.46 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11242,7 +10460,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 33.02 0)
+			(at 251.46 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11253,7 +10471,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 237.49 33.02 0)
+			(at 251.46 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11263,7 +10481,7 @@
 			)
 		)
 		(property "PARTREV" "C"
-			(at 237.49 33.02 0)
+			(at 251.46 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11275,7 +10493,7 @@
 			)
 		)
 		(property "SNAPEDA_PN" "TL3305BF260QG"
-			(at 237.49 33.02 0)
+			(at 251.46 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11287,7 +10505,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 237.49 33.02 0)
+			(at 251.46 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11299,7 +10517,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "5 mm"
-			(at 237.49 33.02 0)
+			(at 251.46 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11311,7 +10529,7 @@
 			)
 		)
 		(property "MANUFACTURER" "E-Switch"
-			(at 237.49 33.02 0)
+			(at 251.46 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11344,100 +10562,8 @@
 		)
 	)
 	(symbol
-		(lib_id "MyParts:TPS79533DCQR")
-		(at 237.49 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9a75164d-4b1d-4ee4-8003-4dd7d7018ffc")
-		(property "Reference" "U4"
-			(at 237.49 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPS79533DCQR"
-			(at 237.49 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "MyParts:SOT127P706X180-6N"
-			(at 237.49 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" ""
-			(at 237.49 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 237.49 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "48aa0cf6-66d7-4380-aee8-e310409814d0")
-		)
-		(pin "2"
-			(uuid "83c4147e-8eda-43aa-a6e7-b9c23dcbe27b")
-		)
-		(pin "3"
-			(uuid "eb79066c-7f7b-4db9-96bc-e983ed7b2e7b")
-		)
-		(pin "4"
-			(uuid "7b4c8d4a-0c27-43c0-a36f-1888606db428")
-		)
-		(pin "5"
-			(uuid "0c43baf7-946f-4868-a482-b8b33e4cd7eb")
-		)
-		(pin "6"
-			(uuid "9819ed6f-ae6e-4afc-8350-5b4a26a09337")
-		)
-		(instances
-			(project "micro_mouse"
-				(path "/82341839-1f3e-4f69-aeb8-98906ae0d68b"
-					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "MyParts:BQ24090DGQR")
-		(at 48.26 92.71 0)
+		(at 62.23 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11448,7 +10574,7 @@
 		(fields_autoplaced yes)
 		(uuid "a10d443b-b1bb-4024-9561-5d249e856720")
 		(property "Reference" "U3"
-			(at 48.26 76.2 0)
+			(at 62.23 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11458,7 +10584,7 @@
 			)
 		)
 		(property "Value" "BQ24090DGQR"
-			(at 48.26 78.74 0)
+			(at 62.23 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11467,8 +10593,8 @@
 				)
 			)
 		)
-		(property "Footprint" "MyParts:IC_XTR111AIDGQR"
-			(at 48.26 92.71 0)
+		(property "Footprint" "BQ24090DGQR:IC_XTR111AIDGQR"
+			(at 62.23 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11480,7 +10606,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 92.71 0)
+			(at 62.23 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11491,7 +10617,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 48.26 92.71 0)
+			(at 62.23 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11541,7 +10667,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 6.35 48.26 0)
+		(at 20.32 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11551,7 +10677,7 @@
 		(dnp no)
 		(uuid "a521e143-83d7-49c1-bcf7-e06b6b553e81")
 		(property "Reference" "#PWR01"
-			(at 6.35 54.61 0)
+			(at 20.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11562,7 +10688,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 6.35 52.07 0)
+			(at 20.32 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11572,7 +10698,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 6.35 48.26 0)
+			(at 20.32 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11583,7 +10709,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 6.35 48.26 0)
+			(at 20.32 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11594,7 +10720,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 6.35 48.26 0)
+			(at 20.32 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11617,7 +10743,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 172.72 45.72 0)
+		(at 186.69 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11627,7 +10753,7 @@
 		(dnp no)
 		(uuid "a788d17e-6545-4671-aee3-fceb9714e009")
 		(property "Reference" "#PWR06"
-			(at 172.72 52.07 0)
+			(at 186.69 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11638,7 +10764,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 172.72 49.53 0)
+			(at 186.69 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11648,7 +10774,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 172.72 45.72 0)
+			(at 186.69 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11659,7 +10785,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 45.72 0)
+			(at 186.69 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11670,7 +10796,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 172.72 45.72 0)
+			(at 186.69 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11693,7 +10819,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 171.45 90.17 180)
+		(at 185.42 86.36 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11703,7 +10829,7 @@
 		(dnp no)
 		(uuid "a9456ac4-8cd9-4782-83fd-2ea50bf7d87c")
 		(property "Reference" "D8"
-			(at 170.18 87.63 0)
+			(at 184.15 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11713,7 +10839,7 @@
 			)
 		)
 		(property "Value" "LOW_LED"
-			(at 172.72 85.09 0)
+			(at 186.69 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11723,7 +10849,7 @@
 			)
 		)
 		(property "Footprint" "LED_THT:LED_D3.0mm"
-			(at 171.45 90.17 0)
+			(at 185.42 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11734,7 +10860,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 90.17 0)
+			(at 185.42 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11745,7 +10871,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 171.45 90.17 0)
+			(at 185.42 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11771,7 +10897,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 6.35 43.18 0)
+		(at 20.32 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11782,7 +10908,7 @@
 		(fields_autoplaced yes)
 		(uuid "afe680e0-d697-4700-922c-e95a606ab9c4")
 		(property "Reference" "R1"
-			(at 8.89 41.91 0)
+			(at 22.86 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11793,7 +10919,7 @@
 			)
 		)
 		(property "Value" "5k1"
-			(at 8.89 44.45 0)
+			(at 22.86 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11804,7 +10930,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 4.572 43.18 90)
+			(at 18.542 39.37 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11815,7 +10941,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 6.35 43.18 0)
+			(at 20.32 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11826,7 +10952,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 6.35 43.18 0)
+			(at 20.32 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11852,7 +10978,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 207.01 40.64 0)
+		(at 220.98 36.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11862,7 +10988,7 @@
 		(dnp no)
 		(uuid "b29c79e0-e419-4ce3-bfca-2dd4627fb0b1")
 		(property "Reference" "C7"
-			(at 209.55 39.37 0)
+			(at 223.52 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11873,7 +10999,7 @@
 			)
 		)
 		(property "Value" "0u1F/50V"
-			(at 207.01 43.18 0)
+			(at 220.98 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11884,7 +11010,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
-			(at 207.9752 44.45 0)
+			(at 221.9452 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11895,7 +11021,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 207.01 40.64 0)
+			(at 220.98 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11906,7 +11032,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 207.01 40.64 0)
+			(at 220.98 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11932,7 +11058,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 218.44 90.17 0)
+		(at 147.32 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11942,7 +11068,7 @@
 		(dnp no)
 		(uuid "bc1e4e13-167c-4ba8-bbf3-b134eb57f89b")
 		(property "Reference" "#PWR017"
-			(at 218.44 96.52 0)
+			(at 147.32 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11953,7 +11079,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 218.44 93.98 0)
+			(at 147.32 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11963,7 +11089,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 218.44 90.17 0)
+			(at 147.32 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11974,7 +11100,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 90.17 0)
+			(at 147.32 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11985,7 +11111,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 218.44 90.17 0)
+			(at 147.32 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12008,7 +11134,7 @@
 	)
 	(symbol
 		(lib_id "MyParts:LESD5D5.0CT1G")
-		(at 73.66 53.34 90)
+		(at 87.63 49.53 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12018,7 +11144,7 @@
 		(dnp no)
 		(uuid "bc5c69e1-e425-4c1a-b8e4-f0eed2b97c34")
 		(property "Reference" "D3"
-			(at 69.85 50.8 90)
+			(at 83.82 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12029,7 +11155,7 @@
 			)
 		)
 		(property "Value" "LESD5D5.0CT1G"
-			(at 74.93 45.72 0)
+			(at 88.9 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12040,8 +11166,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "MyParts:TVS_LESD5D5.0CT1G"
-			(at 73.66 53.34 0)
+		(property "Footprint" "LESD5D5.0CT1G:TVS_LESD5D5.0CT1G"
+			(at 87.63 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12053,7 +11179,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 53.34 0)
+			(at 87.63 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12064,7 +11190,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 73.66 53.34 0)
+			(at 87.63 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12074,7 +11200,7 @@
 			)
 		)
 		(property "PARTREV" "O"
-			(at 73.66 53.34 0)
+			(at 87.63 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12086,7 +11212,7 @@
 			)
 		)
 		(property "MANUFACTURER" "LRC"
-			(at 73.66 53.34 0)
+			(at 87.63 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12098,7 +11224,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "0.7 mm"
-			(at 73.66 53.34 0)
+			(at 87.63 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12110,7 +11236,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 73.66 53.34 0)
+			(at 87.63 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12138,7 +11264,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 287.02 76.2 90)
+		(at 215.9 123.19 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12148,7 +11274,7 @@
 		(dnp no)
 		(uuid "c5adc343-f905-4473-8f31-23b7642c0080")
 		(property "Reference" "D6"
-			(at 285.75 73.66 0)
+			(at 214.63 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12158,7 +11284,7 @@
 			)
 		)
 		(property "Value" "PWR_LED"
-			(at 284.48 80.01 0)
+			(at 213.36 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12168,7 +11294,7 @@
 			)
 		)
 		(property "Footprint" "LED_THT:LED_D3.0mm"
-			(at 287.02 76.2 0)
+			(at 215.9 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12179,7 +11305,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 287.02 76.2 0)
+			(at 215.9 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12190,7 +11316,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 287.02 76.2 0)
+			(at 215.9 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12216,7 +11342,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 176.53 91.44 0)
+		(at 190.5 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12226,7 +11352,7 @@
 		(dnp no)
 		(uuid "d039f812-dfec-407e-b337-95a1769159d6")
 		(property "Reference" "#PWR018"
-			(at 176.53 97.79 0)
+			(at 190.5 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12237,7 +11363,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 176.53 95.25 0)
+			(at 190.5 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12247,7 +11373,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 91.44 0)
+			(at 190.5 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12258,7 +11384,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 91.44 0)
+			(at 190.5 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12269,7 +11395,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 176.53 91.44 0)
+			(at 190.5 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12292,7 +11418,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 114.3 44.45 180)
+		(at 128.27 40.64 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12302,7 +11428,7 @@
 		(dnp no)
 		(uuid "d3df6f3c-2b80-41a4-a4d0-ab1cdefd30c0")
 		(property "Reference" "C2"
-			(at 111.76 45.72 0)
+			(at 125.73 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12313,7 +11439,7 @@
 			)
 		)
 		(property "Value" "1uF/16V"
-			(at 110.49 43.18 0)
+			(at 124.46 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12324,7 +11450,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 113.3348 40.64 0)
+			(at 127.3048 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12335,7 +11461,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 44.45 0)
+			(at 128.27 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12346,7 +11472,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 114.3 44.45 0)
+			(at 128.27 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12372,7 +11498,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 158.75 96.52 0)
+		(at 156.21 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12382,7 +11508,7 @@
 		(dnp no)
 		(uuid "d4de8a72-9df8-46f0-a7e1-0d212f758bbd")
 		(property "Reference" "#PWR05"
-			(at 158.75 102.87 0)
+			(at 156.21 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12393,7 +11519,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 158.75 100.33 0)
+			(at 156.21 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12403,7 +11529,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 158.75 96.52 0)
+			(at 156.21 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12414,7 +11540,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 96.52 0)
+			(at 156.21 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12425,7 +11551,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 158.75 96.52 0)
+			(at 156.21 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12448,7 +11574,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 170.18 39.37 0)
+		(at 184.15 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12458,7 +11584,7 @@
 		(dnp no)
 		(uuid "d6ae43c9-5341-44ec-9acf-e6f170884598")
 		(property "Reference" "C4"
-			(at 173.99 38.1 0)
+			(at 187.96 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12469,7 +11595,7 @@
 			)
 		)
 		(property "Value" "10uF/16V"
-			(at 172.72 40.64 0)
+			(at 186.69 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12480,7 +11606,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 171.1452 43.18 0)
+			(at 185.1152 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12491,7 +11617,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 39.37 0)
+			(at 184.15 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12502,7 +11628,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 170.18 39.37 0)
+			(at 184.15 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12528,7 +11654,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 25.4 85.09 90)
+		(at 39.37 81.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12538,7 +11664,7 @@
 		(dnp no)
 		(uuid "d739310e-ce99-4f77-8dc4-43f46fda460f")
 		(property "Reference" "R6"
-			(at 21.59 83.82 90)
+			(at 35.56 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12548,7 +11674,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 25.4 85.09 90)
+			(at 39.37 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12558,7 +11684,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 25.4 86.868 90)
+			(at 39.37 83.058 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12569,7 +11695,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 85.09 0)
+			(at 39.37 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12580,7 +11706,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 25.4 85.09 0)
+			(at 39.37 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12606,7 +11732,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 279.4 71.12 90)
+		(at 208.28 118.11 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12616,7 +11742,7 @@
 		(dnp no)
 		(uuid "e0ec9baa-3981-4e50-8536-4f883d144ca1")
 		(property "Reference" "R4"
-			(at 279.4 68.58 90)
+			(at 208.28 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12626,7 +11752,7 @@
 			)
 		)
 		(property "Value" "165"
-			(at 279.4 71.12 90)
+			(at 208.28 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12636,7 +11762,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 279.4 72.898 90)
+			(at 208.28 119.888 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12647,7 +11773,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 279.4 71.12 0)
+			(at 208.28 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12658,7 +11784,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 279.4 71.12 0)
+			(at 208.28 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12683,86 +11809,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 270.51 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e5f28879-8368-4ab0-8291-e4d9222fa88b")
-		(property "Reference" "J9"
-			(at 271.145 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 276.86 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 270.51 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 270.51 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 270.51 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4a69ac11-57e4-42f7-b881-2602abdd421e")
-		)
-		(pin "2"
-			(uuid "04af1707-9f12-4fc6-aaf8-29255dfb8239")
-		)
-		(instances
-			(project "micro_mouse"
-				(path "/82341839-1f3e-4f69-aeb8-98906ae0d68b"
-					(reference "J9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "MyParts:TL3305BF260QG")
-		(at 195.58 33.02 0)
+		(at 209.55 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12772,7 +11820,7 @@
 		(dnp no)
 		(uuid "e7b07c0e-bffa-47c4-823d-797450d5acfb")
 		(property "Reference" "S1"
-			(at 195.58 25.4 0)
+			(at 209.55 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12782,7 +11830,7 @@
 			)
 		)
 		(property "Value" "TL3305BF260QG/BOOT"
-			(at 196.85 27.94 0)
+			(at 210.82 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12791,8 +11839,8 @@
 				)
 			)
 		)
-		(property "Footprint" "MyParts:SW_TL3305BF260QG"
-			(at 195.58 33.02 0)
+		(property "Footprint" "TL3305BF260QG:SW_TL3305BF260QG"
+			(at 209.55 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12804,7 +11852,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 33.02 0)
+			(at 209.55 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12815,7 +11863,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 195.58 33.02 0)
+			(at 209.55 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12825,7 +11873,7 @@
 			)
 		)
 		(property "PARTREV" "C"
-			(at 195.58 33.02 0)
+			(at 209.55 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12837,7 +11885,7 @@
 			)
 		)
 		(property "SNAPEDA_PN" "TL3305BF260QG"
-			(at 195.58 33.02 0)
+			(at 209.55 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12849,7 +11897,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 195.58 33.02 0)
+			(at 209.55 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12861,7 +11909,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "5 mm"
-			(at 195.58 33.02 0)
+			(at 209.55 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12873,7 +11921,7 @@
 			)
 		)
 		(property "MANUFACTURER" "E-Switch"
-			(at 195.58 33.02 0)
+			(at 209.55 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12907,7 +11955,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 67.31 104.14 0)
+		(at 81.28 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12917,7 +11965,7 @@
 		(dnp no)
 		(uuid "eb79822d-4af7-4c1a-a7c3-57a29b94be18")
 		(property "Reference" "#PWR015"
-			(at 67.31 110.49 0)
+			(at 81.28 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12928,7 +11976,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 67.31 107.95 0)
+			(at 81.28 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12938,7 +11986,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 104.14 0)
+			(at 81.28 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12949,7 +11997,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 104.14 0)
+			(at 81.28 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12960,7 +12008,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 67.31 104.14 0)
+			(at 81.28 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12983,7 +12031,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 218.44 85.09 0)
+		(at 147.32 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12993,7 +12041,7 @@
 		(dnp no)
 		(uuid "ec14a4bd-b369-4d68-b376-a054272f69dc")
 		(property "Reference" "C13"
-			(at 214.63 87.63 0)
+			(at 143.51 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13004,7 +12052,7 @@
 			)
 		)
 		(property "Value" "10nF/25V"
-			(at 208.28 90.17 0)
+			(at 137.16 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13015,7 +12063,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
-			(at 219.4052 88.9 0)
+			(at 148.2852 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13026,7 +12074,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 85.09 0)
+			(at 147.32 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13037,7 +12085,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 218.44 85.09 0)
+			(at 147.32 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13063,7 +12111,7 @@
 	)
 	(symbol
 		(lib_id "MyParts:LESD5D5.0CT1G")
-		(at 69.85 53.34 90)
+		(at 83.82 49.53 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13073,7 +12121,7 @@
 		(dnp no)
 		(uuid "ec64bda3-2063-4765-9521-1480d68ef0b7")
 		(property "Reference" "D2"
-			(at 66.04 50.8 90)
+			(at 80.01 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13084,7 +12132,7 @@
 			)
 		)
 		(property "Value" "LESD5D5.0CT1G"
-			(at 80.01 45.72 0)
+			(at 93.98 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13094,8 +12142,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "MyParts:TVS_LESD5D5.0CT1G"
-			(at 69.85 53.34 0)
+		(property "Footprint" "LESD5D5.0CT1G:TVS_LESD5D5.0CT1G"
+			(at 83.82 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13107,7 +12155,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 53.34 0)
+			(at 83.82 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13118,7 +12166,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 69.85 53.34 0)
+			(at 83.82 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13128,7 +12176,7 @@
 			)
 		)
 		(property "PARTREV" "O"
-			(at 69.85 53.34 0)
+			(at 83.82 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13140,7 +12188,7 @@
 			)
 		)
 		(property "MANUFACTURER" "LRC"
-			(at 69.85 53.34 0)
+			(at 83.82 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13152,7 +12200,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "0.7 mm"
-			(at 69.85 53.34 0)
+			(at 83.82 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13164,7 +12212,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 69.85 53.34 0)
+			(at 83.82 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13192,7 +12240,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 198.12 78.74 0)
+		(at 127 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13202,7 +12250,7 @@
 		(dnp no)
 		(uuid "f3f1e5ce-87d0-48cd-9856-8b27fec052f0")
 		(property "Reference" "C5"
-			(at 191.77 78.74 0)
+			(at 120.65 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13213,7 +12261,7 @@
 			)
 		)
 		(property "Value" "10uF/16V"
-			(at 186.69 81.28 0)
+			(at 115.57 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13224,7 +12272,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 199.0852 82.55 0)
+			(at 127.9652 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13235,7 +12283,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 78.74 0)
+			(at 127 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13246,7 +12294,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 198.12 78.74 0)
+			(at 127 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13272,7 +12320,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 15.24 87.63 180)
+		(at 29.21 83.82 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13282,7 +12330,7 @@
 		(dnp no)
 		(uuid "fdae3f5e-215d-4418-9bcd-8612744f8465")
 		(property "Reference" "C11"
-			(at 11.43 87.63 0)
+			(at 25.4 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13293,7 +12341,7 @@
 			)
 		)
 		(property "Value" "1uF/16V"
-			(at 12.7 90.17 0)
+			(at 26.67 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13304,7 +12352,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 14.2748 83.82 0)
+			(at 28.2448 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13315,7 +12363,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 15.24 87.63 0)
+			(at 29.21 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13326,7 +12374,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 15.24 87.63 0)
+			(at 29.21 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
