@@ -5036,7 +5036,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a5eb388-e8ad-4856-b8e4-d27431b6223c")
-		(property "Reference" "J3"
+		(property "Reference" "J2"
 			(at 55.88 182.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5101,7 +5101,7 @@
 		(instances
 			(project "4in1servo_tester"
 				(path "/0b619dee-131b-4174-97d0-980203c4d2c0"
-					(reference "J3")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -5730,7 +5730,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "97fbda5e-d11a-4cd5-b9d1-04c92ad4d7c0")
-		(property "Reference" "J2"
+		(property "Reference" "J0"
 			(at 260.35 136.5249 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5794,7 +5794,7 @@
 		(instances
 			(project "4in1servo_tester"
 				(path "/0b619dee-131b-4174-97d0-980203c4d2c0"
-					(reference "J2")
+					(reference "J0")
 					(unit 1)
 				)
 			)
@@ -6255,7 +6255,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba0c23b7-e3c2-4f66-a36e-b2702cc49d5b")
-		(property "Reference" "J5"
+		(property "Reference" "J4"
 			(at 57.15 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6320,7 +6320,7 @@
 		(instances
 			(project "4in1servo_tester"
 				(path "/0b619dee-131b-4174-97d0-980203c4d2c0"
-					(reference "J5")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -6628,7 +6628,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6b55f49-2185-46da-bf85-2ad627d36791")
-		(property "Reference" "J7"
+		(property "Reference" "J3"
 			(at 177.8 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6693,7 +6693,7 @@
 		(instances
 			(project "4in1servo_tester"
 				(path "/0b619dee-131b-4174-97d0-980203c4d2c0"
-					(reference "J7")
+					(reference "J3")
 					(unit 1)
 				)
 			)
