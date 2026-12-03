@@ -509,8 +509,8 @@
     "last_paths": {
       "gencad": "",
       "idf": "",
-      "netlist": "3dp_esc_this_should_be_final11.net",
-      "plot": "",
+      "netlist": "3dp_esc_fixed_headers.net",
+      "plot": "Gerbers/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",

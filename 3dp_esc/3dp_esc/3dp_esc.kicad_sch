@@ -1710,6 +1710,12 @@
 		(uuid "1465a5de-7297-4e9d-90fe-accf71ae1393")
 	)
 	(junction
+		(at 96.52 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "17296f0f-94b2-453f-8320-133e57318f2d")
+	)
+	(junction
 		(at 139.7 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1890,6 +1896,16 @@
 			(type default)
 		)
 		(uuid "480dd392-6e4c-466a-ba80-98370dcb2a82")
+	)
+	(wire
+		(pts
+			(xy 96.52 109.22) (xy 96.52 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b06316b-3ec6-4e0c-8d9b-63f878d7bf01")
 	)
 	(wire
 		(pts
@@ -2243,7 +2259,7 @@
 			)
 		)
 	)
-	(global_label "+5.6V Bat"
+	(global_label "+5.6V"
 		(shape input)
 		(at 142.24 142.24 90)
 		(fields_autoplaced yes)
@@ -2255,7 +2271,7 @@
 		)
 		(uuid "892004ac-eb41-436b-b108-70655dfa563d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 142.24 129.4577 90)
+			(at 142.24 133.57 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2291,7 +2307,7 @@
 			)
 		)
 	)
-	(global_label "-5.6V Bat"
+	(global_label "GND"
 		(shape input)
 		(at 139.7 142.24 90)
 		(fields_autoplaced yes)
@@ -2303,7 +2319,7 @@
 		)
 		(uuid "b302524c-f4e4-4309-9a4f-35a026e2e495")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 139.7 129.4577 90)
+			(at 139.7 135.3843 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2363,7 +2379,7 @@
 			)
 		)
 	)
-	(global_label "-5.6V Bat"
+	(global_label "GND"
 		(shape input)
 		(at 182.88 121.92 0)
 		(fields_autoplaced yes)
@@ -2375,7 +2391,7 @@
 		)
 		(uuid "dc801c85-740e-4a3b-bf94-365b94deba7d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.6623 121.92 0)
+			(at 189.7357 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2387,7 +2403,7 @@
 			)
 		)
 	)
-	(global_label "+5.6V Bat"
+	(global_label "+5.6V"
 		(shape input)
 		(at 182.88 78.74 0)
 		(fields_autoplaced yes)
@@ -2399,7 +2415,7 @@
 		)
 		(uuid "e90c0531-6a2c-459c-87a5-061a20f6be49")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.6623 78.74 0)
+			(at 191.55 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2423,7 +2439,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3be250ab-3b4a-455b-a9dc-68cd7de5ebc5")
-		(property "Reference" "100nf1"
+		(property "Reference" "100nf2"
 			(at 175.26 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2487,7 +2503,7 @@
 		(instances
 			(project "3dp_esc"
 				(path "/78ece2f7-d3c4-4ab2-bec9-d12b45a435bb"
-					(reference "100nf1")
+					(reference "100nf2")
 					(unit 1)
 				)
 			)
@@ -2505,7 +2521,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3cad8056-aa06-422f-8696-ac70bb7bcd0f")
-		(property "Reference" "D1"
+		(property "Reference" "D2"
 			(at 142.24 81.2799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2591,7 +2607,7 @@
 		(instances
 			(project "3dp_esc"
 				(path "/78ece2f7-d3c4-4ab2-bec9-d12b45a435bb"
-					(reference "D1")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -2629,7 +2645,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 121.92 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -2774,7 +2790,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a8667c2e-d145-442a-912b-5f1642582500")
-		(property "Reference" "D2"
+		(property "Reference" "D1"
 			(at 99.06 104.1399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2860,7 +2876,7 @@
 		(instances
 			(project "3dp_esc"
 				(path "/78ece2f7-d3c4-4ab2-bec9-d12b45a435bb"
-					(reference "D2")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -2900,7 +2916,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x02_P2.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 139.7 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -3042,7 +3058,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bec976b2-c413-4b22-b54e-41dd73159ad4")
-		(property "Reference" "100nF2"
+		(property "Reference" "100nF1"
 			(at 157.48 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3106,7 +3122,7 @@
 		(instances
 			(project "3dp_esc"
 				(path "/78ece2f7-d3c4-4ab2-bec9-d12b45a435bb"
-					(reference "100nF2")
+					(reference "100nF1")
 					(unit 1)
 				)
 			)
