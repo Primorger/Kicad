@@ -3374,7 +3374,7 @@
 			)
 		)
 	)
-	(global_label "signal4"
+	(global_label "signal3"
 		(shape output)
 		(at 60.96 73.66 270)
 		(fields_autoplaced yes)
@@ -3494,19 +3494,20 @@
 			)
 		)
 	)
-	(global_label "signal3"
+	(global_label "signal4"
 		(shape output)
 		(at 180.34 91.44 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
+				(face "Classic Console")
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "b68dfb45-72f0-4772-90ac-6090f023f65e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 180.34 81.5002 90)
+			(at 180.34 83.8222 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3590,7 +3591,7 @@
 			)
 		)
 	)
-	(global_label "signal3"
+	(global_label "signal4"
 		(shape output)
 		(at 181.61 72.39 270)
 		(fields_autoplaced yes)
@@ -3662,7 +3663,7 @@
 			)
 		)
 	)
-	(global_label "signal4"
+	(global_label "signal3"
 		(shape output)
 		(at 59.69 92.71 90)
 		(fields_autoplaced yes)
