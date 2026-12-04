@@ -3350,7 +3350,7 @@
 			)
 		)
 	)
-	(global_label "signal1"
+	(global_label "signal2"
 		(shape output)
 		(at 163.83 168.91 90)
 		(fields_autoplaced yes)
@@ -3519,7 +3519,7 @@
 			)
 		)
 	)
-	(global_label "signal2"
+	(global_label "signal1"
 		(shape output)
 		(at 59.69 156.21 270)
 		(fields_autoplaced yes)
@@ -3615,7 +3615,7 @@
 			)
 		)
 	)
-	(global_label "signal2"
+	(global_label "signal1"
 		(shape output)
 		(at 58.42 175.26 90)
 		(fields_autoplaced yes)
@@ -3687,7 +3687,7 @@
 			)
 		)
 	)
-	(global_label "signal1"
+	(global_label "signal2"
 		(shape output)
 		(at 180.34 154.94 270)
 		(fields_autoplaced yes)
@@ -5037,7 +5037,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a5eb388-e8ad-4856-b8e4-d27431b6223c")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 55.88 182.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5102,7 +5102,7 @@
 		(instances
 			(project "4in1servo_tester"
 				(path "/0b619dee-131b-4174-97d0-980203c4d2c0"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -5488,7 +5488,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "91c71108-8a5d-47a3-bdab-76cc4b1a320e")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 161.29 176.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5553,7 +5553,7 @@
 		(instances
 			(project "4in1servo_tester"
 				(path "/0b619dee-131b-4174-97d0-980203c4d2c0"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -6256,7 +6256,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba0c23b7-e3c2-4f66-a36e-b2702cc49d5b")
-		(property "Reference" "J4"
+		(property "Reference" "J3"
 			(at 57.15 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6321,7 +6321,7 @@
 		(instances
 			(project "4in1servo_tester"
 				(path "/0b619dee-131b-4174-97d0-980203c4d2c0"
-					(reference "J4")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -6629,7 +6629,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6b55f49-2185-46da-bf85-2ad627d36791")
-		(property "Reference" "J3"
+		(property "Reference" "J4"
 			(at 177.8 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6694,7 +6694,7 @@
 		(instances
 			(project "4in1servo_tester"
 				(path "/0b619dee-131b-4174-97d0-980203c4d2c0"
-					(reference "J3")
+					(reference "J4")
 					(unit 1)
 				)
 			)
